@@ -62,3 +62,6 @@ supposing we have an Enum with FOO and BAR as value names:
 * [Auth.Permission](http://www.bivio.biz/src/Auth.Permission)
 * [Auth.Role](http://www.bivio.biz/src/Auth.Role)
 * [Auth.RealmType](http://www.bivio.biz/src/Auth.RealmType)
+
+[![Type hierarchy](images/type.png)](images/type.png)
+_(Click for larger view)_
