@@ -52,3 +52,6 @@
 * [Model.Lock](http://www.bivio.biz/src/Model.Lock)
 * [Model.RowTag](http://www.bivio.biz/src/Model.RowTag)
 * [Model.Forum](http://www.bivio.biz/src/Model.Forum)
+
+[![PropertyModel sequence diagram](images/propertymodel.png)](images/propertymodel.png)
+_(Click for larger view)_
