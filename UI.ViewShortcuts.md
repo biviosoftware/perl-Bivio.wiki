@@ -9,7 +9,7 @@
 * older code uses them often
 
 * for new code, prefer creating Widgets to ViewShortcuts  
-('cos we've got better test infrastructure for Widgets)
+(we've got better test infrastructure for Widgets)
 
 ### Examples
 
