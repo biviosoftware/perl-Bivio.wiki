@@ -1,9 +1,9 @@
 * [Introductions](Home)
   * [Agenda](Home)
-  * [There is no bop](Concepts.There-is-no-bop)
-  * [Extreme Programming](Concepts.Extreme-Programming)
-* [Testing](Test.Language)
-  * [Language](Test.Language)
+  * [There is no bop](There-is-no-bop)
+  * [Extreme Programming](Extreme-Programming)
+* [Testing](Test-Language)
+  * [Language](Test-Language)
   * [Unit](Test.Unit)
 * [Model](Type)
   * [[Type]]
