@@ -8,7 +8,7 @@ Love transcends, and conflicting names can still be fatal.
 
 ### Interlocken Loops of Death
 
-![Naming](http://www.bivio.biz/bopdocs/bp/Naming-loops-of-death-300.gif)
+![Naming](images/Naming-loops-of-death-300.gif)
 
 [\[Google Map\]](http://maps.google.com/maps?ll=39.929,-105.127)
 
