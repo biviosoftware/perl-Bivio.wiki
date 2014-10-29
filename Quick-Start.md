@@ -8,7 +8,7 @@ $ bivio copy to <NewProject> <np> <"Some Corp, Inc.">
 
 Pick good names for the arguments to 
 `bivio copy to`
- command.  Our convention is to choose <NewProject> from the domain name of the application.  For example: Freiker (www.freiker.org), or ImpactOnEducation (www.impactoneducation.org)
+ command.  Our convention is to choose <NewProject> from the domain name of the application.  For example: Boltage (www.boltage.org), or ImpactOnEducation (www.impactoneducation.org)
 
 Having run that command you'll now have the following files:
 
