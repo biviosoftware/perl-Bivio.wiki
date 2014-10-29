@@ -66,3 +66,6 @@ If you have a list of things, you want to be able to operate on the collection o
 * [Model.NumberedList](http://www.bivio.biz/src/Model.NumberedList)
 * [Model.StringArrayList](http://www.bivio.biz/src/Model.StringArrayList)
 * [Model.SearchList](http://www.bivio.biz/src/Model.SearchList)
+
+[![ListModel sequence diagram](images/listmodel.png)](images/listmodel.png)
+_(Click for larger view)_
