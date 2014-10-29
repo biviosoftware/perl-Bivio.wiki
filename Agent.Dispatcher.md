@@ -30,3 +30,4 @@ task)
 3. Agent.Reply converts DieCode to server-specific return value
 
 [![Dispatcher sequence diagram](images/dispatcher.png)](images/dispatcher.png)
+_(Click for larger view)_
