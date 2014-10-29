@@ -4,22 +4,22 @@
 
 ### Core Values
 
-* *Communication*
+* **Communication**
 
  "A little Consideration, a little Thought for Others, makes all the difference."
  -- Eeyore (A. A. Milne)
 
-* *Simplicity*
+* **Simplicity**
 
   "Pooh hasn't much Brain, but he never comes to any harm. He does silly things and they turn out right."
    -- Piglet (A. A. Milne)
 
-* *Feedback*
+* **Feedback**
 
   "Well, either a tail is or isn't there. You can't make a mistake about it. And yours isn't there!"
    -- Pooh (A. A. Milne)
 
-* *Courage*
+* **Courage**
 
   "It is hard to be brave, when you're only a Very Small Animal."
    -- Piglet (A. A. Milne)
