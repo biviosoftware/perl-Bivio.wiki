@@ -30,7 +30,7 @@
 
 * Median days between releases: 1
 
-![releases](http://www.bivio.biz/bopdocs/bp/releases.png)
+![releases](images/releases.png)
 
 ### bOP is a state of mind
 
