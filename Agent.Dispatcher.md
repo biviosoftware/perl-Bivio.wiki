@@ -15,6 +15,7 @@ task)
 
   * Call $self->create_request on first iteration
 
+![Dispatcher sequence diagram](images/dispatcher.png)
   * Call $req->set_task
 
   * $task->execute($req)
