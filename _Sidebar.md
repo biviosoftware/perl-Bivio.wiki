@@ -24,6 +24,7 @@
   * [Task](Agent.Task)
   * [Request](Agent.Request)
   * [[ShellUtil]]
+* [IO.Config](IO.Config)
 * [Concepts](Automation-and-Emergence)
   * [Automation and Emergence](Automation-and-Emergence)
   * [Statelessness and Coupling](Statelessness-and-Coupling)
