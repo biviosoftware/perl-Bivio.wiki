@@ -1,5 +1,3 @@
-## Action
-
 Transient business logic 
 
 ### Example actions
