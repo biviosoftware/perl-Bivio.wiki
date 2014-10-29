@@ -2,9 +2,9 @@
 
 ### Introductions
 
-* [Concepts/There is no bOP](Concepts.There-is-no-bOP)
+* [There is no bOP](There-is-no-bOP)
 
-* [Concepts/Extreme Programming](Concepts.Extreme-Programming)
+* [Extreme Programming](Extreme-Programming)
 
 ### Testing
 
@@ -54,8 +54,8 @@
 
 ### Concepts
 
-* [Concepts/Automation and Emergence](Concepts.Automation-and-Emergence)
+* [Automation and Emergence](Automation-and-Emergence)
 
-* [Concepts/Statelessness and Coupling](Concepts.Statelessness-and-Coupling)
+* [Statelessness and Coupling](Statelessness-and-Coupling)
 
-* [Concepts/Name with Discipline](Concepts.Name-with-Discipline)
+* [Name with Discipline](Name-with-Discipline)

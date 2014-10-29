@@ -18,7 +18,7 @@
 
   * ?/baz
 
-  * see also [Concepts/Name_with_Discipline](Concepts.Name_with_Discipline)
+  * see also [Name_with_Discipline](Name_with_Discipline)
 
 * Text: strings for user interface
 

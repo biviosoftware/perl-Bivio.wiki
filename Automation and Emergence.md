@@ -47,4 +47,4 @@
 
   * Writing a lot of code usually means you're not using the right abstraction
 
-* [Concepts/Name with discipline](Concepts.Name-with-discipline)
+* [Name with discipline](Name-with-discipline)
