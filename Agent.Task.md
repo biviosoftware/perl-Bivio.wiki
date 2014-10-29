@@ -7,14 +7,14 @@ next TaskEvent or the terminal state (stop execution and return from the server)
 * Here is a sample task descriptor:
 
 ```
-GROUP_SEARCH_LIST                                                                                      
-62                                                                                                     
-ANY_OWNER                                                                                              
-ANYBODY                                                                                                
-Model.SearchForm                                                                                       
-Model.SearchList->execute_load_page                                                                    
-View.Search->list                                                                                      
-next=GROUP_SEARCH_LIST                                                                                 
+GROUP_SEARCH_LIST
+62                      
+ANY_OWNER               
+ANYBODY                         
+Model.SearchForm                         
+Model.SearchList->execute_load_page                         
+View.Search->list                         
+next=GROUP_SEARCH_LIST                         
 ```
 
 * All Agents end up executing a Task, which is comprised of:
@@ -50,3 +50,6 @@ TaskEvents attributes are:
 * The work is an ordered list of "executable items", which are perl
 (object, method) tuples (or code_refs, which are normally used just
 for debugging).
+
+[![Task sequence diagram](images/task.png)](images/task.png)
+_(Click for larger view)_
