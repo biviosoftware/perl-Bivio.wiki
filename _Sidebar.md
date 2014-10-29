@@ -20,6 +20,7 @@
   * [ViewShortcuts](UI.ViewShortcuts)
 * [Agent](Agent.Dispatcher)
   * [Dispatcher](Agent.Dispatcher)
+  * [Cookie](Agent.Cookie)
   * [Task](Agent.Task)
   * [Request](Agent.Request)
   * [[ShellUtil]]
