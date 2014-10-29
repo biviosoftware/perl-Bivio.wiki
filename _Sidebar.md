@@ -2,8 +2,8 @@
   * [Agenda](Home)
   * [There is no bop](There-is-no-bop)
   * [Extreme Programming](Extreme-Programming)
-* [Testing](Test-Language)
-  * [Language](Test-Language)
+* [Testing](Test.Language)
+  * [Language](Test.Language)
   * [Unit](Test.Unit)
 * [Model](Type)
   * [[Type]]
@@ -23,8 +23,8 @@
   * [Task](Agent.Task)
   * [Request](Agent.Request)
   * [[ShellUtil]]
-* [Concepts](Concepts.Automation-and-Emergence)
-  * [Automation and Emergence](Concepts.Automation-and-Emergence)
-  * [Statelessness and Coupling](Concepts.Statelessness-and-Coupling)
-  * [Name with Discipline](Concepts.Name-with-Discipline)
+* [Concepts](Automation-and-Emergence)
+  * [Automation and Emergence](Automation-and-Emergence)
+  * [Statelessness and Coupling](Statelessness-and-Coupling)
+  * [Name with Discipline](Name-with-Discipline)
 * [Quick Start](Quick-Start)
