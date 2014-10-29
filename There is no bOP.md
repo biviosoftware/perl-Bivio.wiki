@@ -1,5 +1,3 @@
-## There is no bOP
-
   "No man ever steps in the same river twice.  For it's not the same river and he's not the same man." - Heraclitus
 
 * We didn't set out to write a framework when we started in 1999.
