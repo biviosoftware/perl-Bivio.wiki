@@ -1,5 +1,5 @@
 * [Introductions](Home)
-  * [Agenda](Home)
+  * [Agenda](Agenda)
   * [There is no bop](There-is-no-bop)
   * [Extreme Programming](Extreme-Programming)
 * [Testing](Test.Language)
