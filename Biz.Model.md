@@ -60,3 +60,6 @@ instead of returning the loaded object, it returns true or false
 `unauth_load.*()`  
 intentionally longer name  
 if you type unauth, you should be thinking carefully about security
+
+[![Model hierarchy](images/model.png)](images/model.png)
+_(Click for larger view)_
