@@ -1,4 +1,3 @@
-
 * Statelessness means leaving data in the place where it most
 logically belongs, and only in that place.  
 
