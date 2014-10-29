@@ -15,7 +15,6 @@ task)
 
   * Call $self->create_request on first iteration
 
-![Dispatcher sequence diagram](images/dispatcher.png)
   * Call $req->set_task
 
   * $task->execute($req)
@@ -29,3 +28,5 @@ task)
   * Return Bivio.DieCode (if any)
 
 3. Agent.Reply converts DieCode to server-specific return value
+
+![Dispatcher sequence diagram](images/dispatcher.png)
