@@ -1,5 +1,3 @@
-## SQL
-
 Machinery that connects Models to the database schema.
 
 * [SQL.Connection](http://www.bivio.biz/src/SQL.Connection)
