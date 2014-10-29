@@ -48,3 +48,6 @@ say, the incoming data had a malformed date, or email address
 * [Model.WikiForm](http://www.bivio.biz/src/Model.WikiForm)
 * [Model.UserLoginForm](http://www.bivio.biz/src/Model.UserLoginForm)
 * [Model.UserRegisterForm](http://www.bivio.biz/src/Model.UserRegisterForm)
+
+[![FormModel sequence diagram](images/form.png)](images/form.png)
+_(Click for larger view)_
