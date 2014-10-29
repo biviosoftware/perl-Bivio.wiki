@@ -1,5 +1,3 @@
-## Test Language
-
 * Acceptance tests are executable design specifications.  They are also the most imperative-style code in bOP.
 
 * The XP literature understates the profound value of acceptance tests.  They hit on all of the core values.
