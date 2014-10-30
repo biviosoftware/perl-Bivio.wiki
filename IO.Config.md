@@ -31,7 +31,7 @@ Bivio::Biz::Model::UserCreateForm' => {
 containing values for that module.
 
 * IO.Config is the second module to be initialized after Bivio.UNIVERSAL
-(the base class of all bOP modules)
+(the base class of all bop modules)
 
 * Excerpt from MailReceiveDispatchForm:
 
