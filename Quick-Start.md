@@ -13,7 +13,8 @@ Having run that command you'll now have the following files:
 
 ```
 $ cd ~/src/perl/NewProject
-$ find . -name CVS -prune -o -print | sort
+$ find . | sort
+```
 .
 ./BConf.pm
 ./Delegate
@@ -22,28 +23,24 @@ $ find . -name CVS -prune -o -print | sort
 ./Facade
 ./Facade/NewProject.pm
 ./files
-./files/ddl
-./files/ddl/np-constraints.sql
-./files/ddl/np-sequences.sql
-./files/ddl/np-tables.sql
-./files/ddl/site
-./files/ddl/site/Public
-./files/ddl/site/Public/Wiki
-./files/ddl/site/Public/Wiki/StartPage
-./files/newproject
-./files/plain
-./files/plain/i
-./files/plain/i/change.gif
-./files/plain/i/date_picker.gif
-./files/plain/i/dot.gif
-./files/plain/i/favicon.ico
-./files/plain/i/folder_collapsed.gif
-./files/plain/i/folder_empty.gif
-./files/plain/i/folder_expanded.gif
-./files/plain/i/leaf_file.gif
-./files/plain/i/leaf_file_locked.gif
-./files/plain/i/logo.gif
-./files/plain/i/magnifier.gif
+./files/npx
+./files/npx/ddl
+./files/npx/ddl/np-constraints.sql
+./files/npx/ddl/np-sequences.sql
+./files/npx/ddl/np-tables.sql
+./files/npx/plain
+./files/npx/plain/i
+./files/npx/plain/i/change.gif
+./files/npx/plain/i/date_picker.gif
+./files/npx/plain/i/dot.gif
+./files/npx/plain/i/favicon.ico
+./files/npx/plain/i/folder_collapsed.gif
+./files/npx/plain/i/folder_empty.gif
+./files/npx/plain/i/folder_expanded.gif
+./files/npx/plain/i/leaf_file.gif
+./files/npx/plain/i/leaf_file_locked.gif
+./files/npx/plain/i/logo.gif
+./files/npx/plain/i/magnifier.gif
 ./Test
 ./Test/NewProject.pm
 ./Test/t
@@ -54,8 +51,6 @@ $ find . -name CVS -prune -o -print | sort
 ./Util/SQL.pm
 ./View
 ./View/Base.pm
-```
-
 Now you can run:
 ```
 $ b_env NewProject
