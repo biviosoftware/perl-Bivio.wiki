@@ -2,7 +2,7 @@
   * [Agenda](Agenda)
   * [There is no bop](There-is-no-bop)
   * [Extreme Programming](Extreme-Programming)
-* [Testing](Test.Language)
+* Testing
   * [Language](Test.Language)
   * [Unit](Test.Unit)
 * Model
