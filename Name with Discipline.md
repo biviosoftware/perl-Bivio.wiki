@@ -14,7 +14,7 @@ Love transcends, and conflicting names can still be fatal.
 
 ### URIs
 
-* the general pattern in bOP: &lt;domain>/&lt;realm>/&lt;task>/&lt;path_info>?&lt;query>
+* the general pattern in bop: &lt;domain>/&lt;realm>/&lt;task>/&lt;path_info>?&lt;query>
 
   * domain: directs parser to a [UI/Facade](UI.Facade) with task map
 
@@ -64,9 +64,9 @@ my($_CL) = b_use('IO.ClassLoader');
 ### [UNIVERSAL->instance_data_index](http://www.bivio.biz/src/Bivio.UNIVERSAL)
 
 * Perl inheritance breaks encapsulation (no data hiding along hierarchy).  
-bOP objects protect against some violations of encapsulation.
+bop objects protect against some violations of encapsulation.
 
-* bOP objects are blessed array_refs 
+* bop objects are blessed array_refs 
 which is partitioned dynamically along the class lineage
 
 * The "name" is called an Instance Data Index
@@ -89,7 +89,7 @@ sub some_method {
 
 ### [Collection.Attributes](http://www.bivio.biz/src/Collection.Attributes)
 
-* Most classes in bOP inherit from Collection.Attributes
+* Most classes in bop inherit from Collection.Attributes
 
 * Attributes provide put/get API like Java Beans but unlike a Bean,
 values are easily manipulated
