@@ -605,6 +605,3 @@ system.
 * Try to protect global state changes (e.g. set_realm) with b_catch calls.
 In the set_realm case, use with_realm except when you are sure you need
 set_realm.
-```
-#TODO: There should be more with_* methods.
-```
