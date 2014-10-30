@@ -14,7 +14,6 @@ Having run that command you'll now have the following files:
 ```
 $ cd ~/src/perl/NewProject
 $ find . | sort
-```
 .
 ./BConf.pm
 ./Delegate
