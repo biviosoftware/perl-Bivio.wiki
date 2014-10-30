@@ -2,60 +2,60 @@
 
 ### Introductions
 
-* [There is no bOP](There-is-no-bOP)
+* [[There is no bOP]]
 
-* [Extreme Programming](Extreme-Programming)
+* [[Extreme Programming]]
 
 ### Testing
 
-* [Test/Language](Test.Language): HTTP and email acceptance testing
+* [[Test.Language]]: HTTP and email acceptance testing
 
-* [Test/Unit](Test.Unit): Declarative execution of object methods
+* [[Test.Unit]]: Declarative execution of object methods
 
 ### Model
 
-* [Biz/Model](Biz.Model): business logic and persistence
+* [[Biz.Model]]: business logic and persistence
 
-  * [Biz/FormModel](Biz.FormModel): handle changes to the state of the application
+  * [[Biz.FormModel]]: handle changes to the state of the application
 
-  * [Biz/ListModel](Biz.ListModel)
+  * [[Biz.ListModel]]
 
-  * [Biz/PropertyModel](Biz.PropertyModel)
+  * [[Biz.PropertyModel]]
 
-* [Biz/Action](Biz.Action): transient business logic 
+* [[Biz.Action]]: transient business logic 
 
-* [Type](Type)
+* [[Type]]
 
-* [SQL](SQL)
+* [[SQL]]
 
 ### View
 
-* [UI/Facade](UI.Facade): URI map to the Controller among other things
+* [[UI.Facade]]: URI map to the Controller among other things
 
-* [UI/View](UI.View)
+* [[UI.View]]
 
-  * [UI/Widget](UI.Widget)
+  * [[UI.Widget]]
 
-  * [UI/WidgetValueSource](UI.WidgetValueSource)
+  * [[UI.WidgetValueSource]]
 
-  * [UI/WidgetValue](UI.WidgetValue)
+  * [[UI.WidgetValue]]
 
-* [UI/ViewShortcuts](UI.ViewShortcuts)
+* [[UI.ViewShortcuts]]
 
 ### Controller
 
-* [Agent/Dispatcher](Agent.Dispatcher): Adapters to server APIs (apache)
+* [[Agent.Dispatcher]]: Adapters to server APIs (apache)
 
-* [Agent/Task](Agent.Task): The unit of work in an Agent
+* [[Agent.Task]]: The unit of work in an Agent
 
-* [Agent/Request](Agent.Request): key-value store for context of a single (usually HTTP) request
+* [[Agent.Request]]: key-value store for context of a single (usually HTTP) request
 
-* [ShellUtil](ShellUtil): command line View and Controller
+* [[ShellUtil]]: command line View and Controller
 
 ### Concepts
 
-* [Automation and Emergence](Automation-and-Emergence)
+* [[Automation and Emergence]]
 
-* [Statelessness and Coupling](Statelessness-and-Coupling)
+* [[Statelessness and Coupling]]
 
-* [Name with Discipline](Name-with-Discipline)
+* [[Name with Discipline]]

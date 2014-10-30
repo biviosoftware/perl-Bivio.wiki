@@ -1,10 +1,10 @@
 ## UI.View
 
-* [UI/Widget](UI.Widget)
+* [[UI.Widget]]
 
-* [UI/WidgetValueSource](UI.WidgetValueSource)
+* [[UI.WidgetValueSource]]
 
-* [UI/WidgetValue](UI.WidgetValue)
+* [[UI.WidgetValue]]
 
 ### Why not use Template Toolkit?
 
@@ -40,7 +40,7 @@ Page({
 });
 ```
 
-We encapsulate all the html inside a [UI/Widget](UI.Widget).  In this example: Page, Join, H1, Table, and Link.
+We encapsulate all the html inside a [[UI.Widget]].  In this example: Page, Join, H1, Table, and Link.
 
 It's the Widget's responsibility to manage HTML and URI encoding, CVS quoting, ensuring well-formed XML, or correct PDF incantations.
 

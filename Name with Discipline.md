@@ -16,7 +16,7 @@ Love transcends, and conflicting names can still be fatal.
 
 * the general pattern in bop: &lt;domain>/&lt;realm>/&lt;task>/&lt;path_info>?&lt;query>
 
-  * domain: directs parser to a [UI/Facade](UI.Facade) with task map
+  * domain: directs parser to a [[UI.Facade]] with task map
 
   * realm: is a subset of data, users, permissions (data context)
 
@@ -117,8 +117,8 @@ and mistake integer (version)
 
 ### Other examples
 
-* [UI/Facade](UI.Facade) keys
+* [[UI.Facade]] keys
 
-* method names (see examples in [Biz/Model](Biz.Model) and [Biz/ListModel](Biz.ListModel))
+* method names (see examples in [[Biz.Model] and [[Biz.ListModel]]
 
 * BConf files use their package name for the hash key

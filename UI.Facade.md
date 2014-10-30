@@ -18,7 +18,7 @@
 
   * ?/baz
 
-  * see also [Name_with_Discipline](Name_with_Discipline)
+  * see also [[Name with Discipline]]
 
 * Text: strings for user interface
 
@@ -48,7 +48,7 @@
 
   * pops off the left-most word and looks again
 
-* Keys used in a framework [UI/View](UI.View) are fairly specific
+* Keys used in a framework [[UI.View]] are fairly specific
 
 * Keys in UI.FacadeBase are fairly general
 

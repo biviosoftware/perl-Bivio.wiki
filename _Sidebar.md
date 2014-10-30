@@ -1,33 +1,33 @@
 * [Introductions](Home)
-  * [Agenda](Agenda)
-  * [There is no bop](There-is-no-bop)
-  * [Extreme Programming](Extreme-Programming)
+  * [[Agenda]]
+  * [[There is no bop]]
+  * [[Extreme Programming]]
 * Testing
-  * [Language](Test.Language)
-  * [Unit](Test.Unit)
+  * [[Test.Language]]
+  * [[Test.Unit]]
 * Model
   * [[Type]]
-  * [Model](Biz.Model)
-  * [FormModel](Biz.FormModel)
-  * [ListModel](Biz.ListModel)
-  * [PropertyModel](Biz.PropertyModel)
-  * [Action](Biz.Action)
+  * [[Biz.Model]]
+  * [[Biz.FormModel]]
+  * [[Biz.ListModel]]
+  * [[Biz.PropertyModel]]
+  * [[Biz.Action]]
   * [[SQL]]
 * View
-  * [Facade](UI.Facade)
-  * [View](UI.View)
-  * [Widget](UI.Widget)
-  * [ViewShortcuts](UI.ViewShortcuts)
+  * [[UI.Facade]]
+  * [[UI.View]]
+  * [[UI.Widget]]
+  * [[UI.ViewShortcuts]]
 * Agent
-  * [Dispatcher](Agent.Dispatcher)
-  * [Cookie](Agent.Cookie)
-  * [Task](Agent.Task)
-  * [Request](Agent.Request)
+  * [[Agent.Dispatcher]]
+  * [[Agent.Cookie]]
+  * [[Agent.Task]]
+  * [[Agent.Request]]
   * [[ShellUtil]]
-* [IO.Config](IO.Config)
+* [[IO.Config]]
 * Concepts
   * [[Automation and Emergence]]
   * [[Statelessness and Coupling]]
   * [[Name with Discipline]]
   * [[Coding Style]]
-* [Quick Start](Quick-Start)
+* [[Quick Start]]
