@@ -15,7 +15,6 @@ Having run that command you'll now have the following files:
 $ cd ~/src/perl/NewProject
 $ find . -name CVS -prune -o -print | sort
 .
-./Action
 ./BConf.pm
 ./Delegate
 ./Delegate/TaskId.pm
@@ -33,7 +32,6 @@ $ find . -name CVS -prune -o -print | sort
 ./files/ddl/site/Public/Wiki/StartPage
 ./files/newproject
 ./files/plain
-./files/plain/f
 ./files/plain/i
 ./files/plain/i/change.gif
 ./files/plain/i/date_picker.gif
@@ -46,12 +44,10 @@ $ find . -name CVS -prune -o -print | sort
 ./files/plain/i/leaf_file_locked.gif
 ./files/plain/i/logo.gif
 ./files/plain/i/magnifier.gif
-./Model
 ./Test
 ./Test/NewProject.pm
 ./Test/t
 ./Test/t/base.btest
-./Type
 ./UIXHTML
 ./UIXHTML/ViewShortcuts.pm
 ./Util
