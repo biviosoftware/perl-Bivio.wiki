@@ -19,7 +19,7 @@ next=GROUP_SEARCH_LIST
 
 * All Agents end up executing a Task, which is comprised of:
 
-  * Agent.TaskId: an enumeration of all possible tasks in a bOP server
+  * Agent.TaskId: an enumeration of all possible tasks in a bop server
 instance
 
   * Auth.RealmType: In what kinds of realms does this task operate in
