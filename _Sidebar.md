@@ -27,7 +27,7 @@
 * [IO.Config](IO.Config)
 * Concepts
   * [[Automation and Emergence]]
-  * [Statelessness and Coupling]]
+  * [[Statelessness and Coupling]]
   * [[Name with Discipline]]
   * [[Coding Style]]
 * [Quick Start](Quick-Start)
