@@ -1,8 +1,7 @@
 Most frameworks offer a command to bootstrap a project quickly.  Here's ours.
 
 ```
-$ cd ~/src/perl/ProjEx
-$ export BCONF=~/bconf/projex.bconf
+$ b_env ProjEx
 $ bivio copy to <NewProject> <np> <"Some Corp, Inc.">
 ```
 
