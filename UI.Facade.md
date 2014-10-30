@@ -8,7 +8,7 @@
 
 * Task
 
-  * [UI.Task](http://www.bivio.biz/src/UI.Task) _(src)_
+  * [UI.Task](http://www.bivio.biz/src/FacadeComponent.Task) _(src)_
 
   * `parse_uri()` handles incoming URIs
 
