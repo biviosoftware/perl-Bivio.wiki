@@ -8,7 +8,7 @@ by an HTTP POST, or direct execution (calling a FormModel).
 * Most of the business logic ends up in models.  Usually models
 will call other models, and rely on the ORM to do the work of
 generating the SQL.  However, models sometimes call
-[SQL.Connection](http://www.bivio.biz/src/SQL.Connection)
+[SQL.Connection](http://www.bivio.biz/src/SQL.Connection) _(src)_
 directly with an inline SELECT (DML is always generated).
 
 ### Three basic kinds of models:

@@ -8,7 +8,7 @@
 
 * Task
 
-  * [UI.Task](http://www.bivio.biz/src/UI.Task)
+  * [UI.Task](http://www.bivio.biz/src/UI.Task) _(src)_
 
   * `parse_uri()` handles incoming URIs
 
@@ -62,4 +62,4 @@
 
 * we use different labels in site-admin realm
 
-* [UI.FacadeBase](http://www.bivio.biz/src/UI.FacadeBase)
+* [UI.FacadeBase](http://www.bivio.biz/src/UI.FacadeBase) _(src)_

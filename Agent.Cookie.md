@@ -8,5 +8,5 @@ Model.UserLoginForm uses the cookie values to load the user from the database an
 _(Click for larger view)_
 
 ### Implementation 
-* [Delegate.Cookie](http://www.bivio.biz/src/Delegate.Cookie)
-* [Model.UserLoginForm](http://www.bivio.biz/src/Model.UserLoginForm)
+* [Delegate.Cookie](http://www.bivio.biz/src/Delegate.Cookie) _(src)_
+* [Model.UserLoginForm](http://www.bivio.biz/src/Model.UserLoginForm) _(src)_

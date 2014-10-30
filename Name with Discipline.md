@@ -24,7 +24,8 @@ Love transcends, and conflicting names can still be fatal.
 
   * path_info: data for task, if task accepts/wants it
 
-  * query: parameters to ListModel, usually ([SQL.ListQuery](http://www.bivio.biz/src/SQL.ListQuery))
+  * query: parameters to ListModel, usually
+    ([SQL.ListQuery](http://www.bivio.biz/src/SQL.ListQuery)) _(src)_
 
   * &lt;task>
 
@@ -59,7 +60,7 @@ my($_CL) = b_use('IO.ClassLoader');
 
   * [Acceptance Tests](http://www.bivio.biz/f/bOP/tests/Bivio/PetShop/Test/t/login.btest)
 
-  * [Views](http://www.bivio.biz/src/View.Error)
+  * [Views](http://www.bivio.biz/src/View.Error) _(src)_
 
 ### [UNIVERSAL->instance_data_index](http://www.bivio.biz/src/Bivio.UNIVERSAL)
 
@@ -113,7 +114,7 @@ values are easily manipulated
 * A PrimaryId is a globally unique name for that row, partitioned 
 by instance id (sequenced), type (user, club, file), database (scalability),
 and mistake integer (version)
-* [Type.PrimaryId](http://www.bivio.biz/src/Type.PrimaryId)
+* [Type.PrimaryId](http://www.bivio.biz/src/Type.PrimaryId) _(src)_
 
 ### Other examples
 

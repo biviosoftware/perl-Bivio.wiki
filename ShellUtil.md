@@ -41,11 +41,11 @@ options:
 
 ### some interesting ShellUtils
 
-* [ShellUtil.SQL](http://www.bivio.biz/src/ShellUtil): create database, create test data, schema changes and upgrades
+* [ShellUtil.SQL](http://www.bivio.biz/src/ShellUtil) _(src)_: create database, create test data, schema changes and upgrades
 
-* [ShellUtil.Release](http://www.bivio.biz/src/ShellUtil.Release): configuration and release management (perl driving tar and rpm)
+* [ShellUtil.Release](http://www.bivio.biz/src/ShellUtil.Release) _(src)_: configuration and release management (perl driving tar and rpm)
 
-* [ShellUtil.RealmAdmin](http://www.bivio.biz/src/ShellUtil.RealmAdmin)
+* [ShellUtil.RealmAdmin](http://www.bivio.biz/src/ShellUtil.RealmAdmin) _(src)_
 ```
   reset_password()
   join_user()
@@ -53,11 +53,11 @@ options:
   users()
 ```
 
-* [ShellUtil.User](http://www.bivio.biz/src/ShellUtil.User)
+* [ShellUtil.User](http://www.bivio.biz/src/ShellUtil.User) _(src)_
 ```
   realms()
 ```
 
-* [ShellUtil.RealmRole](http://www.bivio.biz/src/ShellUtil.RealmRole): manipulating RealmRole objects, which map a (realm, role) tuple to a set of permissions
+* [ShellUtil.RealmRole](http://www.bivio.biz/src/ShellUtil.RealmRole) _(src)_: manipulating RealmRole objects, which map a (realm, role) tuple to a set of permissions
 
-* [ShellUtil.LinuxConfig](http://www.bivio.biz/src/ShellUtil.LinuxConfig): more support for configuration management
+* [ShellUtil.LinuxConfig](http://www.bivio.biz/src/ShellUtil.LinuxConfig) _(src)_: more support for configuration management
