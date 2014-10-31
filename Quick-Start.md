@@ -55,10 +55,10 @@ $ find . | sort
 Now you can run:
 ```
 $ b_env NewProject
+$ bivio Project link_facade_files
 $ bivio SQL init_dbms
-created database 'np<user>'
 $ bivio SQL create_test_db
-$ $ b-httpd run
+$ b-httpd run
 Starting: /usr/sbin/httpd -X -d /home/<user>/src/perl/TestProject/files/httpd -f /
 home/<user>/src/perl/TestProject/files/httpd/httpd5575.conf on port 8000
 ```
