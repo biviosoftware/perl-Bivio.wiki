@@ -1,6 +1,6 @@
 Below are the steps to create simple task which returns "Hello World!" as a text/plain document. First, a new task named `HELLO_WORLD_ACTION` will be added to the project's Facade and to the project TaskId definition.
 
-* Modify Facade/NewProject.pm
+* Modify Facade/NewProject.pm, add the lines prefixed with `>`. The Facade file contains all the application URIs and maps each Task to a URI.
 ```
 __PACKAGE__->new({
     uri => 'npx',
@@ -18,7 +18,7 @@ __PACKAGE__->new({
 });
 ```
 
-* Modify Delegate/TaskId.pm
+* Modify Delegate/TaskId.pm, add the lines prefixed with '>'. This is adding a task named `HELLO_WORLD_ACTION` with id 501. The task runs in the `GENERAL` realm and requires the `ANYBODY` permission to execute.
 ```
 sub get_delegate_info {
     my($proto) = @_;
@@ -34,7 +34,7 @@ sub get_delegate_info {
 }
 ```
 
-* Add Action/HelloWorld.pm
+* Create a new file Action/HelloWorld.pm
 ```
 package NewProject::Action::HelloWorld;
 use strict;
@@ -51,7 +51,7 @@ sub execute {
 1;
 ```
 
-Now start the webserver and point the browser to http://localhost:8000/pub/hello-world or run wget from the command line.
+Now start the webserver and point the browser to <http://localhost:8000/pub/hello-world> or run wget from the command line.
 ```
 $ b-httpd run
 ```
@@ -68,3 +68,5 @@ Content-Type: text/plain
 
 Hello World!
 ```
+
+*** 
