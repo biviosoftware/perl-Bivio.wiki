@@ -1,4 +1,4 @@
-Now we'll go through the steps to write a simple application named "My Status". The application will allow a user of a Forum to enter a status code and text describing their current activity, for example, (busy, "At work") or (not busy, "Walking the dog").
+Now we'll go through the steps to write a simple application named "My Status". The application will allow a user of a Forum to enter a status code and text describing their current activity, for example, (busy, "At work") or (away, "Walking the dog").
 
 Any member of the Forum may update their status at any time. The Forum administrator can view a list of the forum members and their current status.
 
