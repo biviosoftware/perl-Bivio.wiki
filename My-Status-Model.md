@@ -15,7 +15,7 @@ sub internal_initialize {
         columns => {
             realm_id => ['RealmOwner.realm_id', 'PRIMARY_KEY'],
             user_id => ['User.user_id', 'PRIMARY_KEY'],
-            status_code => ['Type.MyStatusCode', 'NOT_NULL'],
+            status_code => ['MyStatusCode', 'NOT_NULL'],
             status_comment => ['Text', 'NOT_NULL'],
             modified_date_time => ['DateTime', 'NOT_NULL'],
         },
@@ -76,4 +76,61 @@ __PACKAGE__->compile([
 ]);
 
 1;
+```
+
+* Now we can recreate the database schema to include our new Property model by running:
+```
+$ bivio SQL -force create_test_db
+```
+
+* Finally, create a bunit test which tests the create/update methods on our new PropertyModel. Create a new file Model/t/MyStatus.bunit
+```perl
+PropertyModel();
+req()->set_realm_and_user('site', 'adm');
+[
+    # remove the model if it exists
+    delete => [
+        [{
+            user_id => req('auth_user_id'),
+            realm_id => req('auth_id'),
+        }] => not_die(),
+    ],
+    # create a new MyStatus model for user adm
+    create => [
+        [{
+            status_code => Type_MyStatusCode()->BUSY,
+            status_comment => 'In a meeting',
+        }] => [{
+            'Model.MyStatus' => {
+                status_code => Type_MyStatusCode()->BUSY,
+                status_comment => 'In a meeting',
+            },
+        }],
+    ],
+    # update the MyStatus model and verify the change
+    update => [
+        [{
+            status_comment => 'At lunch',
+        }] => [{
+            'Model.MyStatus' => {
+                status_code => Type_MyStatusCode()->BUSY,
+                status_comment => 'At lunch',
+            },
+        }],
+    ],
+    # all changes are rolled back at the end of the bunit
+];
+```
+
+* Run the test from the command line:
+```
+$ b-test unit MyStatus.bunit
+      MyStatus.bunit: PASSED
+Output:
+  1..3
+  ok 1
+  ok 2
+  ok 3
+  All (3) tests PASSED
+All (1) tests PASSED
 ```
