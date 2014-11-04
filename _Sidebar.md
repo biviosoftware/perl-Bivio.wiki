@@ -33,5 +33,6 @@
 * Writing Applications
   * [[Quick Start]]
   * [[Hello World Action]]
+  * [[My Status Application]]
   * [[Hello World View]]
   * [[Adding a FormModel]]
