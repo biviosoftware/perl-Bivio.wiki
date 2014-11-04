@@ -2,7 +2,7 @@ Most frameworks offer a command to bootstrap a project quickly.  Here's ours.
 
 ```
 $ b_env ProjEx
-$ bivio copy to <NewProject> <np> <"Some Corp, Inc.">
+$ bivio copy to NewProject np "Some Corp, Inc."
 ```
 
 Pick good names for the arguments to 
