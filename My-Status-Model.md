@@ -36,7 +36,7 @@ sub load_or_create {
     my($self) = @_;
     # Loads an existing MyStatus or creates a default one.
     if ($self->unsafe_load) {
-	return $self;
+        return $self;
     }
     return $self->create({
         status_code => b_use('Type.MyStatusCode')->UNKNOWN,
