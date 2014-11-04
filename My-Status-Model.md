@@ -124,7 +124,7 @@ req()->set_realm_and_user('site', 'adm');
 
 * Run the test from the command line:
 ```
-$ b-test unit MyStatus.bunit
+$ bivio Test unit MyStatus.bunit
       MyStatus.bunit: PASSED
 Output:
   1..3
