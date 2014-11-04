@@ -7,6 +7,8 @@ For this application, we'll need the following:
   * MY_STATUS -- The user's current status with links to other tasks
   * MY_STATUS_UPDATE -- The update state form
   * MY_STATUS_LIST -- The administrator's list of all users' status
+* Type
+  * MyStatusCode enum containing status code values
 * Model
   * MyStatus property model
   * MyStatusList list model
