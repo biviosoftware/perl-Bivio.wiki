@@ -14,8 +14,8 @@ For this application, we'll need the following:
   * MY_STATUS_UPDATE -- The update state form
   * MY_STATUS_LIST -- The administrator's list of all users' status
 * View
-  * my-status -- view for the MY_STATUS task 
-  * my-status-update -- view for the MY_STATUS_UPDATE task
-  * my-status-list -- view for the MY_STATUS_LIST task
+  * my_status -- view for the MY_STATUS task 
+  * my_status_update -- view for the MY_STATUS_UPDATE task
+  * my_status_list -- view for the MY_STATUS_LIST task
 
 
