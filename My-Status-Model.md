@@ -26,7 +26,7 @@ sub internal_initialize {
 1;
 ```
 
-* Next we add the database schema definition to the files/npx/ddl/np-tables.sql
+* Next we add the database schema definition to the `files/npx/ddl/np-tables.sql`
 ```sql
 CREATE TABLE my_status_t (
   realm_id NUMERIC(18) NOT NULL,
@@ -39,7 +39,7 @@ CREATE TABLE my_status_t (
 /
 ```
 
-* And database constraints, files/npx/ddl/np-constraints.sql
+* And database constraints, `files/npx/ddl/np-constraints.sql`
 ```sql
 ALTER TABLE my_status_t
   ADD CONSTRAINT my_status_t2
@@ -61,7 +61,7 @@ CREATE INDEX my_status_t5 ON my_status_t (
 /
 ```
 
-* Then we create the new enum Type.MyStatusCode, creating the file Type/MyStatusCode.pm
+* Then we create the new enum Type.MyStatusCode, creating the file `Type/MyStatusCode.pm`
 ```perl
 package NewProject::Type::MyStatusCode;
 use strict;
@@ -83,7 +83,7 @@ __PACKAGE__->compile([
 $ bivio SQL -force create_test_db
 ```
 
-* Finally, create a bunit test which tests the create/update methods on our new PropertyModel. Create a new file Model/t/MyStatus.bunit
+* Finally, create a bunit test which tests the create/update methods on our new PropertyModel. Create a new file `Model/t/MyStatus.bunit`
 ```perl
 PropertyModel();
 req()->set_realm_and_user('site', 'adm');
