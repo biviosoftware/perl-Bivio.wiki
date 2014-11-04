@@ -117,33 +117,33 @@ req()->set_realm_and_user('site', 'adm');
     ],
     # create a new model, verify defaults
     load_or_create => [
-	[] => [{
+        [] => [{
             'Model.MyStatus' => {
                 status_code => Type_MyStatusCode()->UNKNOWN,
                 status_comment => undef,
             },
-	}],
+        }],
     ],
     # update the MyStatus model and verify the change
     update => [
-	[{
+        [{
             status_comment => 'At lunch',
             status_code => Type_MyStatusCode()->BUSY,
-	}] => [{
+        }] => [{
             'Model.MyStatus' => {
                 status_code => Type_MyStatusCode()->BUSY,
                 status_comment => 'At lunch',
             },
-	}],
+        }],
     ],
     # verify load_or_create() returns the same values
     load_or_create => [
-	[] => [{
+        [] => [{
             'Model.MyStatus' => {
                 status_code => Type_MyStatusCode()->BUSY,
                 status_comment => 'At lunch',
             },
-	}],
+        }],
     ],
     # all changes are rolled back at the end of the bunit
 ];
