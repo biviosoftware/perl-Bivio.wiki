@@ -7,6 +7,14 @@ package NewProject::Model::MyStatus;
 use strict;
 use Bivio::Base 'Model.RealmBase';
 
+sub execute_load_or_create {
+    my($proto, $req) = @_;
+    # To be called from a Task - load the current model for the Realm/User 
+    # or create one with default values.
+    $proto->new($req)->load_or_create;
+    return;
+}
+
 sub internal_initialize {
     my($self) = @_;
     return $self->merge_initialize_info($self->SUPER::internal_initialize, {
@@ -20,6 +28,17 @@ sub internal_initialize {
             modified_date_time => ['DateTime', 'NOT_NULL'],
         },
         auth_user_id => 'user_id',
+    });
+}
+
+sub load_or_create {
+    my($self) = @_;
+    # Loads an existing MyStatus or creates a default one.
+    if ($self->unsafe_load) {
+	return $self;
+    }
+    return $self->create({
+        status_code => b_use('Type.MyStatusCode')->UNKNOWN,
     });
 }
 
