@@ -35,7 +35,6 @@
   * [[Hello World Action]]
 * My\-Status Example Application
   * [[Application Summary]]
-  * [[My Status Example Application]]
   * [[My Status Model]]
   * [[Hello World View]]
   * [[Adding a FormModel]]
