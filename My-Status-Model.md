@@ -17,6 +17,7 @@ sub execute_load_or_create {
 
 sub internal_initialize {
     my($self) = @_;
+    # MyStatus model definition
     return $self->merge_initialize_info($self->SUPER::internal_initialize, {
         version => 1,
         table_name => 'my_status_t',
