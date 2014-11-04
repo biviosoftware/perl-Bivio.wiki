@@ -115,28 +115,35 @@ req()->set_realm_and_user('site', 'adm');
             realm_id => req('auth_id'),
         }] => not_die(),
     ],
-    # create a new MyStatus model for user adm
-    create => [
-        [{
-            status_code => Type_MyStatusCode()->BUSY,
-            status_comment => 'In a meeting',
-        }] => [{
+    # create a new model, verify defaults
+    load_or_create => [
+	[] => [{
             'Model.MyStatus' => {
-                status_code => Type_MyStatusCode()->BUSY,
-                status_comment => 'In a meeting',
+		status_code => Type_MyStatusCode()->UNKNOWN,
+		status_comment => undef,
             },
-        }],
+	}],
     ],
     # update the MyStatus model and verify the change
     update => [
-        [{
+	[{
             status_comment => 'At lunch',
-        }] => [{
+            status_code => Type_MyStatusCode()->BUSY,
+	}] => [{
             'Model.MyStatus' => {
-                status_code => Type_MyStatusCode()->BUSY,
-                status_comment => 'At lunch',
+		status_code => Type_MyStatusCode()->BUSY,
+		status_comment => 'At lunch',
             },
-        }],
+	}],
+    ],
+    # verify load_or_create() returns the same values
+    load_or_create => [
+	[] => [{
+            'Model.MyStatus' => {
+		status_code => Type_MyStatusCode()->BUSY,
+		status_comment => 'At lunch',
+            },
+	}],
     ],
     # all changes are rolled back at the end of the bunit
 ];
@@ -151,6 +158,7 @@ Output:
   ok 1
   ok 2
   ok 3
-  All (3) tests PASSED
+  ok 4
+  All (4) tests PASSED
 All (1) tests PASSED
 ```
