@@ -119,8 +119,8 @@ req()->set_realm_and_user('site', 'adm');
     load_or_create => [
 	[] => [{
             'Model.MyStatus' => {
-		status_code => Type_MyStatusCode()->UNKNOWN,
-		status_comment => undef,
+                status_code => Type_MyStatusCode()->UNKNOWN,
+                status_comment => undef,
             },
 	}],
     ],
@@ -131,8 +131,8 @@ req()->set_realm_and_user('site', 'adm');
             status_code => Type_MyStatusCode()->BUSY,
 	}] => [{
             'Model.MyStatus' => {
-		status_code => Type_MyStatusCode()->BUSY,
-		status_comment => 'At lunch',
+                status_code => Type_MyStatusCode()->BUSY,
+                status_comment => 'At lunch',
             },
 	}],
     ],
@@ -140,8 +140,8 @@ req()->set_realm_and_user('site', 'adm');
     load_or_create => [
 	[] => [{
             'Model.MyStatus' => {
-		status_code => Type_MyStatusCode()->BUSY,
-		status_comment => 'At lunch',
+                status_code => Type_MyStatusCode()->BUSY,
+                status_comment => 'At lunch',
             },
 	}],
     ],
