@@ -16,7 +16,7 @@ sub internal_initialize {
             realm_id => ['RealmOwner.realm_id', 'PRIMARY_KEY'],
             user_id => ['User.user_id', 'PRIMARY_KEY'],
             status_code => ['MyStatusCode', 'NOT_NULL'],
-            status_comment => ['Text', 'NOT_NULL'],
+            status_comment => ['Text', 'NONE'],
             modified_date_time => ['DateTime', 'NOT_NULL'],
         },
         auth_user_id => 'user_id',
@@ -32,7 +32,7 @@ CREATE TABLE my_status_t (
   realm_id NUMERIC(18) NOT NULL,
   user_id NUMERIC(18) NOT NULL,
   status_code NUMERIC(2) NOT NULL,
-  status_comment VARCHAR(500) NOT NULL,
+  status_comment VARCHAR(500),
   modified_date_time DATE NOT NULL,
   CONSTRAINT my_status_t1 PRIMARY KEY(realm_id, user_id)
 )
