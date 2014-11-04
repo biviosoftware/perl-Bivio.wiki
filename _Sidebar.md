@@ -33,8 +33,9 @@
 * Getting Started
   * [[Quick Start]]
   * [[Hello World Action]]
-* My\-Status Example Application
+* My-Status Example Application
   * [[Application Summary]]
   * [[My Status Model]]
+  * [[Adding The Tasks]]
   * [[Hello World View]]
   * [[Adding a FormModel]]
