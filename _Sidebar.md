@@ -30,10 +30,12 @@
   * [[Statelessness and Coupling]]
   * [[Name with Discipline]]
   * [[Coding Style]]
-* Writing Applications
+* Getting Started
   * [[Quick Start]]
   * [[Hello World Action]]
+* My\-Status Example Application
+  * [[Application Summary]]
   * [[My Status Example Application]]
-    * [[My Status Model]]
+  * [[My Status Model]]
   * [[Hello World View]]
   * [[Adding a FormModel]]
