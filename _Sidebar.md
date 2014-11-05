@@ -38,4 +38,4 @@
   * [[My Status Model]]
   * [[Adding the List and Form Models]]
   * [[Adding the Views]]
-  * [[Tying it Together with the Task and Facade]]
+  * [[Tasks and Facade]]
