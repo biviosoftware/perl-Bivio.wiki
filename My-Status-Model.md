@@ -1,5 +1,8 @@
 In this step, we'll add the PropertyModel and its database schema, along with the MyStatusCode enum type.
 
+[![My-Status Classes](images/my-status-classes.png)](images/my-status-classes.png)
+_(Click for larger view)_
+
 * First we define the Model.MyStatus as a new file Model/MyStatus.pm. The MyStatus model derives from [Model.RealmBase](http://www.bivio.biz/src/Model.RealmBase) which provides support for automatically updating the user_id and modified_date_time fields.
 
 ```perl
