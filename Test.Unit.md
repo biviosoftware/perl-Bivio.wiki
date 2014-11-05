@@ -10,7 +10,7 @@ other semantic errors (method not found) for the programmer.
 
 * Excerpt from Date.bunit, a simple Type.Date unit test:
 
-```
+```perl
 Type();
 DateTime()->set_test_now('1/1/1900 12:0:0', req());
 [
