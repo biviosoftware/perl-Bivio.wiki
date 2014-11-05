@@ -37,4 +37,5 @@
   * [[Application Summary]]
   * [[My Status Model]]
   * [[Adding the List and Form Models]]
-  * [[Adding The Tasks]]
+  * [[Adding the Views]]
+  * [[Tying it Together with the Task and Facade]]
