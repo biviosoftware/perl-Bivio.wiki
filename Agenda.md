@@ -10,13 +10,7 @@ Concepts:
 
 Review
 
-* Action.CardGame
-
-* CardGameList
-
-* CardGame.View
-
-* Tables (Club)
+* My-Status Sample Application
 
 ### What to expect
 
