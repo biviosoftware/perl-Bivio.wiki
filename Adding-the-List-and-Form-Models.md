@@ -1,6 +1,6 @@
 Now we'll create the ListModel used by the admin task to show all the Forum's users and their status.
 
-* Create the file `Model/MyStatusList.pm`
+* Create the file `Model/MyStatusList.pm`. ListModels define the relationship between PropertyModels for querying lists of data.
 ```perl
 package NewProject::Model::MyStatusList;
 use strict;
@@ -34,7 +34,7 @@ sub internal_initialize {
 1;
 ```
 
-* And the FormModel, `Model/MyStatusForm.pm`
+* And the FormModel, `Model/MyStatusForm.pm`. FormModels provide business logic for user-submitted input.
 ```perl
 package NewProject::Model::MyStatusForm;
 use strict;
