@@ -2,7 +2,7 @@ Most frameworks offer a command to bootstrap a project quickly.  Here's ours.
 
 ```
 $ b_env ProjEx
-$ bivio copy to NewProject np "Some Corp, Inc."
+$ bivio Copy to NewProject np "Some Corp, Inc."
 ```
 
 Pick good names for the arguments to 
@@ -58,7 +58,7 @@ $ b_env NewProject
 $ bivio Project link_facade_files
 $ bivio SQL init_dbms
 $ bivio SQL create_test_db
-$ b-httpd run
+$ bibio HTTPD run
 Starting: /usr/sbin/httpd -X -d /home/<user>/src/perl/TestProject/files/httpd -f /
 home/<user>/src/perl/TestProject/files/httpd/httpd5575.conf on port 8000
 ```
