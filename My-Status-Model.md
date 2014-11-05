@@ -7,17 +7,16 @@ package NewProject::Model::MyStatus;
 use strict;
 use Bivio::Base 'Model.RealmBase';
 
-sub execute_load_or_create {
+sub execute_load_or_create_for_auth_user {
     my($proto, $req) = @_;
-    # To be called from a Task - load the current model for the Realm/User 
+    # To be called from a Task - load the current model for the Realm/User
     # or create one with default values.
-    $proto->new($req)->load_or_create;
+    $proto->new($req)->load_or_create_for_auth_user;
     return;
 }
 
 sub internal_initialize {
     my($self) = @_;
-    # MyStatus model definition
     return $self->merge_initialize_info($self->SUPER::internal_initialize, {
         version => 1,
         table_name => 'my_status_t',
@@ -28,14 +27,14 @@ sub internal_initialize {
             status_comment => ['Text', 'NONE'],
             modified_date_time => ['DateTime', 'NOT_NULL'],
         },
-        auth_user_id => 'user_id',
     });
 }
 
-sub load_or_create {
+sub load_or_create_for_auth_user {
     my($self) = @_;
-    # Loads an existing MyStatus or creates a default one.
-    if ($self->unsafe_load) {
+    if ($self->unsafe_load({
+        user_id => $self->req('auth_user_id'),
+    })) {
         return $self;
     }
     return $self->create({
@@ -116,34 +115,34 @@ req()->set_realm_and_user('site', 'adm');
         }] => not_die(),
     ],
     # create a new model, verify defaults
-    load_or_create => [
+    load_or_create_for_auth_user => [
         [] => [{
             'Model.MyStatus' => {
-                status_code => Type_MyStatusCode()->UNKNOWN,
-                status_comment => undef,
+		status_code => Type_MyStatusCode()->UNKNOWN,
+		status_comment => undef,
             },
-        }],
+	}],
     ],
     # update the MyStatus model and verify the change
     update => [
-        [{
+	[{
             status_comment => 'At lunch',
             status_code => Type_MyStatusCode()->BUSY,
-        }] => [{
+	}] => [{
             'Model.MyStatus' => {
-                status_code => Type_MyStatusCode()->BUSY,
-                status_comment => 'At lunch',
+		status_code => Type_MyStatusCode()->BUSY,
+		status_comment => 'At lunch',
             },
-        }],
+	}],
     ],
     # verify load_or_create() returns the same values
-    load_or_create => [
-        [] => [{
+    load_or_create_for_auth_user => [
+	[] => [{
             'Model.MyStatus' => {
-                status_code => Type_MyStatusCode()->BUSY,
-                status_comment => 'At lunch',
+		status_code => Type_MyStatusCode()->BUSY,
+		status_comment => 'At lunch',
             },
-        }],
+	}],
     ],
     # all changes are rolled back at the end of the bunit
 ];
