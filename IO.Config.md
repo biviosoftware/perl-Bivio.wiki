@@ -12,7 +12,7 @@ for later use.
 
 * An excerpt from PetShop.BConf:
 
-```
+```perl
 Bivio::Biz::Model::UserCreateForm' => {
     unapproved_applicant_mode => 1,
 },
@@ -35,7 +35,7 @@ containing values for that module.
 
 * Excerpt from MailReceiveDispatchForm:
 
-```
+```perl
 my($_C) = b_use('IO.Config');
 $_C->register(my $_CFG = {
     ignore_dashes_in_recipient => $_C->if_version(5),
@@ -49,7 +49,7 @@ features.
 
 * Excerpt from Delegate.Cookie:
 
-```
+```perl
 sub handle_config {
     my(undef, $cfg) = @_;
     b_die($cfg->{domain}, ': domain must begin with dot (.)')
@@ -73,7 +73,7 @@ starting point for configuration values.
 
 * A sample pet.bconf:
 
-```
+```perl
 use strict;
 use Bivio::PetShop::BConf;
 Bivio::PetShop::BConf->dev(8000, {
