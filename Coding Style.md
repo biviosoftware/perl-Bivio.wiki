@@ -6,7 +6,7 @@
 
 * Keyword statements are formatted with the keyword (if, elsif, while,
   continue) beginning the line:
-```
+```perl
     if ($a eq $b) {
        some op;
     }
@@ -21,7 +21,7 @@
 * All lines should be less than 80 characters, including pod.  Any
 perl line that exceeds 80 char should break on logic, '(', or '->',
 e.g., 
-```
+```perl
     long_line_call(
         arg1, arg2);
 
@@ -41,7 +41,7 @@ e.g.,
 ```
 
 * Operators should have spaces around them:
-```
+```perl
     $a = $b + $c;
     $a = $b . $c;
 ```
@@ -51,7 +51,7 @@ region).
 
 * Don't line things up vertically. It gets messed up as the program is
 maintained and variables are renamed.
-```
+```perl
     my($name) = 'Paul';
     my($favorite_color) = 'green';
     ### not
@@ -111,7 +111,7 @@ file_delete.
 #### Variables:
 
 * Multiword variables names should use the form:
-```
+```perl
     my($long_name) = ...;
 ```
 
@@ -119,7 +119,7 @@ file_delete.
 
 * Constant subs should be uppercase and use '_' to separate
 words. Declare  constants before methods. e.g.
-```
+```perl
      sub SOME_CONSTANT {
          return 10;
      }
@@ -132,7 +132,7 @@ Use C-c c in emacs to create constants.
 
      Called to do something from subclasses to superclasses or vice-versa.
 
-```
+```perl
      sub internal_this_class_family {
 	 my(self) = @_;
 	 die('protected method') unless
@@ -152,7 +152,7 @@ dispatching an object method anyway.
 
 * Comments should always be on their own line, with a space after the '#'.
      Eg:
-```
+```perl
      sub _foo() {
      my($num) = @_;
      # This is a fine comment
@@ -166,12 +166,12 @@ dispatching an object method anyway.
 * Code which is unfinished or a "hack" which should be fixed is marked as
 below. This comment is left justified, so it is easily recognizable.
 
-```
+```perl
      #TODO: Description of problem here.
 ```
 
 * Code which depends on a future release of bOP should get:
-```
+```perl
     #BEBOP-11.99 remove this method
 ```
 
@@ -187,7 +187,7 @@ statements.  You'll never find the print statements again.
 
 If you define the subroutine _trace in cperl-mode, it will automatically
 insert the following statements:
-```
+```perl
     b_use('IO.Trace');
     our($_TRACE);
 ```
@@ -199,7 +199,7 @@ modified with the value of the trace parameters. See the module documentation
 for more details.
 
 Usage:
-```
+```perl
      _trace($bla) if $_TRACE;
 ```
 In emacs this can be inserted with C-c t.
@@ -207,7 +207,7 @@ In emacs this can be inserted with C-c t.
 * Configuration is handled by registering with `IO.Config`.
 If you define the method `handle_config` in cperl-mode, it automatically
 inserts the following code:
-```
+```perl
      b_use('IO.Config')->register(my $_CFG = {
         param1 => 'default1',
      });
@@ -227,7 +227,7 @@ Do not depend on the value of the contents.
 
 * Use `Bivio::ShellUtil` as the base class for program function classes.
 The programs themselves should simply call:
-```
+```perl
    Bivio::Some::Program::Package->main(@ARGV);
 ```
 
@@ -236,7 +236,7 @@ The programs themselves should simply call:
 which should always return the request being rendered.
 
 You'll need to use:
-```
+```perl
    $source->get_request->get_widget_value
 ```
 on widget values set from inherited attributes, e.g. form_model.
@@ -248,14 +248,14 @@ If there is another constant, e.g. entry_type, make sure the auth_id qualifies
 this table.
 
 * Magic variables are conveniences. Here is a list:
-```
+```perl
      $_A is 'Bivio::Type::Amount'.
      $_W is 'Bivio::UI::HTML::Widget'.
      $_IDI is the instance data index, see Bivio::UNIVERSALx
 ```
 
 * CONNECT BY should be programmed as follows:
-```
+```sql
      SELECT expense_category_id, name, deductible,
      parent_category_id, level
      FROM expense_category_t
@@ -271,20 +271,20 @@ should be specified in the "START WITH" and the "CONNECT BY".
 
 #### Perl/General:
 
-```
+```perl
     #!/usr/bin/perl -w
     use strict;
 ```
 
 * To force the debugger to stop at a particular piece of code, use:
-```
+```perl
      $DB::single = 1;
 ```
 It is harmless if the debugger isn't running. compile.PL has this otherwise
 you never get a chance to "break" the debugger.
 
 * Watch out for this one:
-```
+```perl
      my($value) = '0.00';
      #--- case one ------
      $value ||= 'blah';
@@ -297,11 +297,11 @@ so it won't be applied. The second is the correct form. Very embarrassing.
 * Avoid variable interpolation in trace and die statements. If the
 variables are undef, this may cause problems. Also avoid string concatenation
 (which defeats string checking).
-```
+```perl
 	   _trace('Name = ', $name) if $_TRACE;
 ```
 Incorrect usage:
-```
+```perl
 	   _trace("Name = $name") if $_TRACE; # WRONG
 	   _trace('Name ='.$name) if $_TRACE; # WRONG
 ```
@@ -309,7 +309,7 @@ _trace statements never need a '\n' at the end.
 
 * Perl commands that are methods should be followed by a parenthesis (no
 space) like all methods.
-```
+```perl
 	   if (defined($foo)) {...
       not  if (defined $foo)  {...
 ```
@@ -318,7 +318,7 @@ space) like all methods.
 
 * To avoid namespace pollution created by the @EXPORT=... statement in third
 party modules, packages should be imported as
-```
+```perl
      use Third::Party::Package ();
 ```
 Unfortunately, this doesn't always work. perl's autoload feature is abused
@@ -330,7 +330,7 @@ stable interfaces in the face of third party API changes.
 #### Method Dispatch:
 
 * Always call public static methods using the dynamic dispatch (->) form.
-```
+```perl
      ex.
      Foo->bar(); # not Foo::bar(), or bar().
 ```
@@ -340,14 +340,14 @@ form is used--see below.
 
 * Constants should be called with dynamic dispatch (->), because they may
 be overriden,
-```
+```perl
      e.g. Bivio::Biz::FormModel->SUBMIT_OK.
 ```
 Invoke private methods using the form &lt;method-name>(...). This avoids
 dynamic lookup and will always use the method from the current package.
 Prepend a '_' to private methods and variables.
      ex.
-```
+```perl
      my($_GLOBAL_PRIVATE) = ...;
      sub _foo {
      my($self) = @_;
@@ -379,14 +379,14 @@ avoids having to know the field names of all super/sub classes when
 adding a new field to a class.
 
      ex.
-```	 
+```perl	 
      my($fields) = {};
      $self->{$_PACKAGE} = $fields;
      $fields->{'foo'} = ...;
 ```
 When calling overridden method in superclass, try to use the following
 form:
-```
+```perl
      sub some_method {
      my($self) = shift;
      .... my stuff here...
@@ -425,7 +425,7 @@ the word 'temp' in a variable name. Avoiding temporary variables makes
 it easier to analyze long methods. This rule can be relaxed in certain
 cases (like format statements).
      ex.
-```	 
+```perl	 
      sub add_error {
 	 my($self, $error) = @_;
 
@@ -464,7 +464,7 @@ The advantages of using one language for everything outweighs
 almost any disadvantage.
 
 * Methods that return a value should use the 'return' keyword.
-```
+```perl
      sub foo {
          return 1;
      }
@@ -485,7 +485,7 @@ returned when data is invalid, e.g. no rows match a user query.
 error. Use `Bivio::Die` when in doubt. In general, die is
 just a short hand which doesn't check its arguments carefully. You can
 also use:
-```
+```perl
      Bivio::Die->throw('DIE', {entity => $bla, ....});
 ```
 This is more cumbersome, but allows you to set an arbitrary list of attributes
@@ -493,19 +493,19 @@ associated with the error. Typically, you just want to print a message
 with some arguments, so the above form is rarely used.
 
 * If you can continue, but would like to log the error use
-```
+```perl
    Bivio::IO::Alert->warn
 ```
 
 * If you can continue, but would like to log the error use
-```
+```perl
    Bivio::IO::Alert->warn
 ```
 
 ### Arguments
 
 * Try to always unwrap arguments as the first statement.
-```
+```perl
      sub foo {
 	 my($self, $count, $file_name) = @_;
 	 ...
@@ -514,7 +514,7 @@ with some arguments, so the above form is rarely used.
 
 There are a few exceptions. In constructors, you may pass the arguments
 on as follows:
-```
+```perl
      sub new {
          my($self) = shift->SUPER::new(@_);
      }
@@ -524,14 +524,14 @@ If the function is overloaded or takes unlimited arguments, i.e. it checks
 the number and type of its parameters, it may make sense to check @_ explicitly.
 
 If you have no need for $self or $proto, you may say
-```
+```perl
      sub my_static_func {
          my(undef, $other_arg) = @_;
      }
 ```
 Another special case is the use of $fields (see discussion of instance
 state&lt;/a>). If you don't need $self, you may use:
-```
+```perl
      sub my_func {
          my($fields) = shift->[$_IDI]
      }
@@ -542,7 +542,7 @@ state&lt;/a>). If you don't need $self, you may use:
 * Avoid implicit coupling in code.  Here's a subtle example of implicit
 coupling that was in Model.AuthUserRealmList.  It's caused by the
 implicit coupling natural to the use of inheritance:
-```
+```perl
     sub internal_post_load_row {
 	my($self, $row) = @_;
 	return 0
@@ -556,7 +556,7 @@ implicit coupling natural to the use of inheritance:
 What's happening here is that it assumes $fields is defined.  That's not
 necessarily the case.  Perl autovivifies the $fields hash, which means
 that is_defined_for_facade is false even if you don't enter this routine:
-```
+```perl
     sub load_all_for_task {
 	my($self, $task_id) = @_;
 	$task_id = $_TI->from_any($task_id || $self->req('task_id'));
@@ -574,7 +574,7 @@ that is_defined_for_facade is false even if you don't enter this routine:
 There are many other entry points that will call internal_post_load_row to be
 called.  Therefore, you need to protect against $fields not being defined, like
 this in internal_post_load_row:
-```
+```perl
     my($fields) = $self->[$_IDI] || b_die('must call load_all_for_task');
 ```
 This way if anybody calls internal_post_load_row via iterate or load_all
