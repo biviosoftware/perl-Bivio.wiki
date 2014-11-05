@@ -21,6 +21,3 @@ For this application, we'll need the following:
   * my_status -- view for the MY_STATUS task 
   * my_status_update -- view for the MY_STATUS_UPDATE task
   * my_status_admin_list -- view for the MY_STATUS_ADMIN_LIST task
-
-[![My-Status Classes](images/my-status-classes.png)](images/my-status-classes.png)
-_(Click for larger view)_
