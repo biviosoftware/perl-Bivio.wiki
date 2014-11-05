@@ -26,8 +26,8 @@ Review
 
 ### Resources
 
-* This wiki
+* This wiki  
 <https://github.com/biviosoftware/perl-Bivio/wiki>
 
-* Formatted and browse-able source can be found as
+* Formatted and browse-able source can be found as  
 <http://www.bivio.biz/src/Bivio::Agent::Request>
