@@ -36,6 +36,5 @@
 * My-Status Example Application
   * [[Application Summary]]
   * [[My Status Model]]
+  * [[Adding the List and Form Models]]
   * [[Adding The Tasks]]
-  * [[Hello World View]]
-  * [[Adding a FormModel]]
