@@ -1,6 +1,6 @@
 Most frameworks offer a command to bootstrap a project quickly.  Here's ours.
 
-```
+```bash
 $ b_env ProjEx
 $ bivio Copy to NewProject np "Some Corp, Inc."
 ```
@@ -11,7 +11,7 @@ Pick good names for the arguments to
 
 Having run that command you'll now have the following files:
 
-```
+```bash
 $ cd ~/src/perl/NewProject
 $ find . | sort
 .
@@ -53,7 +53,7 @@ $ find . | sort
 ```
 
 Now you can run:
-```
+```bash
 $ b_env NewProject
 $ bivio Project link_facade_files
 $ bivio SQL init_dbms
