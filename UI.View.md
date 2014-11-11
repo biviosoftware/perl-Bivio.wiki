@@ -12,7 +12,7 @@ We think TT2's style of templating is inside out.  (Same goes for *many* templat
 
 Instead of this:
 
-```
+```html
 <html>
 <head>
 <title>[% title %]</title>
@@ -28,7 +28,7 @@ Instead of this:
 ```
 
 We would write something more like this:
-```
+```perl
 Page({
     head => Title(['title']),
     body => Join([

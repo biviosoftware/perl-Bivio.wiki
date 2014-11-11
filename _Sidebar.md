@@ -24,7 +24,9 @@
   * [[Agent.Task]]
   * [[Agent.Request]]
   * [[ShellUtil]]
-* [[IO.Config]]
+* Application Support
+  * [[Die and Exception Handling]]
+  * [[IO.Config]]
 * Concepts
   * [[Automation and Emergence]]
   * [[Statelessness and Coupling]]

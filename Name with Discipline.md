@@ -79,7 +79,7 @@ and yes, we only support single inheritance
 
 * An class then access its instance data as follows:
 
-```
+```perl
 sub some_method {
     my($self) = @_;
     my($fields) = $self->[$_IDI] ||= {};

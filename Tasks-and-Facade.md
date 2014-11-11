@@ -1,4 +1,4 @@
-The Task and Facade files tie together all the application pieces. The Task definition provides the HTTP entry points, execution items and the permissions required to run the task. The Facade defines the application URIs and model field labels.
+The Task and Facade files tie all the application pieces together. The Task definition provides the application entry point, execution items and the permissions required to run the task. The Facade defines the application URIs and model field labels.
 
 * Add the entries below to the `Delegate/TaskId.pm` file.
 ```perl

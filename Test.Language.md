@@ -16,7 +16,7 @@ Traditional specifications immediately deviate from the implementation as develo
 
 * Excerpt from search.btest used in the PetShop demo application:
 
-  ```
+  ```perl
   test_setup('PetShop');
   home_page();
   search_for('corgi');
@@ -37,7 +37,7 @@ Traditional specifications immediately deviate from the implementation as develo
 
 * Application-specific testing subroutines are declared in their own package.  For example, PetShop-specific subroutines are found in `PetShop::Test::PetShop`.  One such example used in this test is the 
 `search_for` subroutine:  
-```
+```perl
 sub search_for {
     my($self, $words) = @_;
     $self->submit_form(search => {

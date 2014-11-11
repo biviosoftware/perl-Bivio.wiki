@@ -39,3 +39,7 @@ Output:
   1 ok
 All (1) tests PASSED
 ```
+
+All of the files modified for this tutorial can be found here:
+
+[my-status-application-files.tgz](images/my-status-application-files.tgz)

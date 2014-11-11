@@ -10,13 +10,7 @@ Concepts:
 
 Review
 
-* Action.CardGame
-
-* CardGameList
-
-* CardGame.View
-
-* Tables (Club)
+* My-Status Sample Application
 
 ### What to expect
 
@@ -32,11 +26,8 @@ Review
 
 ### Resources
 
-* Search on bivio.biz, e.g.
-<http://www.bivio.biz/site/search?s=task>
+* This wiki  
+<https://github.com/biviosoftware/perl-Bivio/wiki>
 
-* Or, Google knows all (as usual), e.g.,
-["bivio task"](http://www.google.com/search?q=bivio+task)
-
-* Formatted and browsable source can be found as
+* Formatted and browse-able source can be found as  
 <http://www.bivio.biz/src/Bivio::Agent::Request>

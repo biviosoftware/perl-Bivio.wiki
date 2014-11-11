@@ -35,7 +35,7 @@ sub get_delegate_info {
 ```
 
 * Create a new file Action/HelloWorld.pm
-```
+```perl
 package NewProject::Action::HelloWorld;
 use strict;
 use Bivio::Base 'Biz.Action';
@@ -52,10 +52,10 @@ sub execute {
 ```
 
 Now start the webserver and point the browser to <http://localhost:8000/pub/hello-world> or run wget from the command line.
+```bash
+$ bivio HTTPD run
 ```
-$ b-httpd run
-```
-```
+```bash
 $ wget -q -O - --save-headers http://localhost:8000/pub/hello-world
 HTTP/1.1 200 OK
 Date: Tue, 04 Nov 2014 18:32:44 GMT
