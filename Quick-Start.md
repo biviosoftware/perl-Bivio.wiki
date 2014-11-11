@@ -76,3 +76,8 @@ Login using the email "adm" and password "password". You will then
 arrive at the main Web Site wiki page with access to the standard bOP applications.
 
 [![Some Corp login](images/some-corp3.png)](images/some-corp3.png)
+
+Below is the table structure for the built-in applications.
+
+[![bivio database](images/realm-tables.png)](images/realm-tables.png)
+_(Click for larger view)_
