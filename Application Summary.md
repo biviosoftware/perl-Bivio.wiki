@@ -13,7 +13,7 @@ For this application, we'll need the following:
 * Type
   * MyStatusCode enum containing status code values
 * Model
-  * MyStatus property model
+  * MyStatus property model which updates the my_status_t db table
   * MyStatusList list model
   * MyStatusForm form model
 * Tasks
