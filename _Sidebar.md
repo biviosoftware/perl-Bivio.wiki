@@ -1,7 +1,14 @@
-* [Introductions](Home)
-  * [[Agenda]]
-  * [[There is no bop]]
-  * [[Extreme Programming]]
+* [[Agenda]]
+* Getting Started
+  * [[Quick Start]]
+  * [[Hello World Action]]
+* My-Status Example Application
+  * [[Application Summary]]
+  * [[My Status Model]]
+  * [[Adding the List and Form Models]]
+  * [[Adding the Views]]
+  * [[Tasks and Facade]]
+  * [[Acceptance Test]]
 * Testing
   * [[Test.Language]]
   * [[Test.Unit]]
@@ -32,13 +39,3 @@
   * [[Statelessness and Coupling]]
   * [[Name with Discipline]]
   * [[Coding Style]]
-* Getting Started
-  * [[Quick Start]]
-  * [[Hello World Action]]
-* My-Status Example Application
-  * [[Application Summary]]
-  * [[My Status Model]]
-  * [[Adding the List and Form Models]]
-  * [[Adding the Views]]
-  * [[Tasks and Facade]]
-  * [[Acceptance Test]]
