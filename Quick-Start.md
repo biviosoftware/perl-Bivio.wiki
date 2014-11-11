@@ -62,3 +62,5 @@ home/<user>/src/perl/TestProject/files/httpd/httpd5575.conf on port 8000
 ```
 
 And visit the webpage <http://localhost:8000>
+
+[![Some Corp screenshopt](images/some-corp1.png)](images/some-corp1.png)
