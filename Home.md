@@ -2,11 +2,15 @@
 
 ### Getting Started
 
+Setup a new BOP application and create a simple entry point.
+
 * [[Quick Start]]
 
 * [[Hello World Action]]
 
 ### My-Status Example Application
+
+Write a new application which tracks a user's status within a forum.
 
 * [[Application Summary]]
 
@@ -22,15 +26,17 @@
 
 ### Model
 
+Models contain the ORM (object relational mapping) and application business logic.
+
 * [[Type]]
 
 * [[Biz.Model]]: business logic and persistence
 
-  * [[Biz.FormModel]]: handle changes to the state of the application
+  * [[Biz.PropertyModel]]: CRUD (create/read/update/delete) to a database table 
 
-  * [[Biz.ListModel]]
+  * [[Biz.ListModel]]: tabular data-set with paging and sorting
 
-  * [[Biz.PropertyModel]]
+  * [[Biz.FormModel]]: user input validation and application business logic
 
 * [[Biz.Action]]: transient business logic 
 
@@ -38,7 +44,7 @@
 
 ### View
 
-* [[UI.Facade]]: URI map to the Controller among other things
+* [[UI.Facade]]: provides URI route to the Task and application text to the Views
 
 * [[UI.View]]
 
@@ -50,11 +56,11 @@
 
 * [[UI.ViewShortcuts]]
 
-### Controller
+### Task (Controller)
 
 * [[Agent.Dispatcher]]: Adapters to server APIs (apache)
 
-* [[Agent.Cookie]]
+* [[Agent.Cookie]]: User authentication state
 
 * [[Agent.Task]]: The unit of work in an Agent
 
