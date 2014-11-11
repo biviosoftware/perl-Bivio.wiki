@@ -63,20 +63,24 @@ home/<user>/src/perl/TestProject/files/httpd/httpd5575.conf on port 8000
 
 And visit the webpage <http://localhost:8000>
 
+---
 The homepage will appear with a place-holder wiki page.
 
 [![Some Corp screenshopt](images/some-corp1.png)](images/some-corp1.png)
 
+---
 Select the "Register" link, followed by the "Already registered" link
 to view the Login page.
 
 [![Some Corp login](images/some-corp2.png)](images/some-corp2.png)
 
+---
 Login using the email "adm" and password "password". You will then
 arrive at the main Web Site wiki page with access to the standard bOP applications.
 
 [![Some Corp login](images/some-corp3.png)](images/some-corp3.png)
 
+---
 Below is the table structure for the built-in applications.
 
 [![bivio database](images/bivio-tables.png)](images/bivio-tables.png)
