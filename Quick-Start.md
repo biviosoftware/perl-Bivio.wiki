@@ -79,5 +79,5 @@ arrive at the main Web Site wiki page with access to the standard bOP applicatio
 
 Below is the table structure for the built-in applications.
 
-[![bivio database](images/realm-tables.png)](images/realm-tables.png)
+[![bivio database](images/bivio-tables.png)](images/bivio-tables.png)
 _(Click for larger view)_
