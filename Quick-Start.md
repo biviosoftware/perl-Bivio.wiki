@@ -76,12 +76,12 @@ to view the Login page.
 
 ---
 Login using the email "adm" and password "password". You will then
-arrive at the main Web Site wiki page with access to the standard bOP applications.
+arrive at the main Web Site wiki page with access to the standard BOP applications.
 
 [![Some Corp login](images/some-corp3.png)](images/some-corp3.png)
 
 ---
-Below is the table structure for the built-in applications.
+Below is the table structure for the standard applications.
 
 [![bivio database](images/bivio-tables.png)](images/bivio-tables.png)
 _(Click for larger view)_
