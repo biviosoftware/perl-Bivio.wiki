@@ -1,4 +1,4 @@
-* [[Agenda]]
+* [Agenda](Home)
 * Getting Started
   * [[Quick Start]]
   * [[Hello World Action]]
