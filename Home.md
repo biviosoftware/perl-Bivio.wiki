@@ -50,8 +50,6 @@ Models contain the ORM (object relational mapping) and application business logi
 
   * [[UI.Widget]]
 
-  * [[UI.WidgetValueSource]]
-
   * [[UI.WidgetValue]]
 
 * [[UI.ViewShortcuts]]
