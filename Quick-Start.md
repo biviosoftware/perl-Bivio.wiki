@@ -63,7 +63,7 @@ home/<user>/src/perl/TestProject/files/httpd/httpd5575.conf on port 8000
 
 And visit the webpage <http://localhost:8000>
 
-The homoepage will appear with a place-holder wiki page.
+The homepage will appear with a place-holder wiki page.
 [![Some Corp screenshopt](images/some-corp1.png)](images/some-corp1.png)
 
 Select the "Register" link, followed by the "Already registered" link
