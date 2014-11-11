@@ -3,8 +3,11 @@ Now we'll go through the steps to write a simple application named "My Status". 
 Any member of the Forum may update their status at any time. The Forum administrator can view a list of the forum members and their current status.
 
 ![My-Status Page](images/my-status-page.png)
+---
 ![My-Status Form](images/my-status-form.png)
+---
 ![My-Status Admin List](images/my-status-admin-page.png)
+---
 
 For this application, we'll need the following:
 * Type
