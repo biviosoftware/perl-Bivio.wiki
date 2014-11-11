@@ -72,4 +72,4 @@ to view the Login page.
 
 Login using the email "adm" and password "password". You will then
 arrive at the main Web Site wiki page with access to the standard bOP applications.
-[![Some Corp login](images/some-corp2.png)](images/some-corp2.png)
+[![Some Corp login](images/some-corp3.png)](images/some-corp3.png)
