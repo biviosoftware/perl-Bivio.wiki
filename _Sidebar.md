@@ -9,9 +9,6 @@
   * [[Adding the Views]]
   * [[Tasks and Facade]]
   * [[Acceptance Test]]
-* Testing
-  * [[Test.Language]]
-  * [[Test.Unit]]
 * Model
   * [[Type]]
   * [[Biz.Model]]
@@ -31,6 +28,9 @@
   * [[Agent.Task]]
   * [[Agent.Request]]
   * [[ShellUtil]]
+* Testing
+  * [[Test.Language]]
+  * [[Test.Unit]]
 * Application Support
   * [[Die and Exception Handling]]
   * [[IO.Config]]
