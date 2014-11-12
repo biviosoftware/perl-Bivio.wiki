@@ -23,7 +23,7 @@
   * [[UI.Widget]]
   * [[UI.WIdgetValue]]
   * [[UI.ViewShortcuts]]
-* Agent
+* Task
   * [[Agent.Dispatcher]]
   * [[Agent.Cookie]]
   * [[Agent.Task]]
