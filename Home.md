@@ -1,4 +1,4 @@
-## bOP documentation
+## BOP documentation
 
 ### Getting Started
 

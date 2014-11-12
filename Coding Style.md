@@ -1,4 +1,4 @@
-## CodingStyle - documents bOP coding style
+## CodingStyle - documents BOP coding style
 
 ### Format
 
@@ -170,7 +170,7 @@ below. This comment is left justified, so it is easily recognizable.
      #TODO: Description of problem here.
 ```
 
-* Code which depends on a future release of bOP should get:
+* Code which depends on a future release of BOP should get:
 ```perl
     #BEBOP-11.99 remove this method
 ```
