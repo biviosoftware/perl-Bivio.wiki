@@ -33,9 +33,9 @@ The Task and Facade files tie all the application pieces together. The Task defi
 * And update the `Facade/NewProject.pm` file with the URL and field labels.
 ```
 __PACKAGE__->new({
-    uri => 'npx',
-    http_host => 'www.npx.com',
-    mail_host => 'npx.com',
+    uri => 'newproject',
+    http_host => 'www.newproject.com',
+    mail_host => 'newproject.com',
     is_production => 1,
     Text => [
         [site_name => q{Some Corp, Inc.}],
