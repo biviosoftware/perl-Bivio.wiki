@@ -27,13 +27,13 @@ e.g.,
 
     really_long_args(
         arg1,
-	arg2,
-	...
+        arg2,
+        ...
     );
 
     $some_object->long_method(
         arg1,
-	arg2,
+        arg2,
     );
 
     $some_long_object
@@ -128,15 +128,15 @@ Use C-c c in emacs to create constants.
 
 * Protected methods begin with an `internal_` prefix, as in:
 
-	`internal_this_class_family()`
+        `internal_this_class_family()`
 
      Called to do something from subclasses to superclasses or vice-versa.
 
 ```perl
      sub internal_this_class_family {
-	 my(self) = @_;
-	 die('protected method') unless
-	     caller(0)->isa(__PACKAGE__);
+         my(self) = @_;
+         die('protected method') unless
+             caller(0)->isa(__PACKAGE__);
      }
 ```
 Normally, we don't "protect" a protected method with an assertion like this.
@@ -153,14 +153,14 @@ dispatching an object method anyway.
 * Comments should always be on their own line, with a space after the '#'.
      Eg:
 ```perl
-     sub _foo() {
-     my($num) = @_;
-     # This is a fine comment
-     while ($num < 10) {
-     #this one has bad spacing
-     ...
-     } # and don't put one here
-     }
+    sub _foo() {
+        my($num) = @_;
+        # This is a fine comment
+        while ($num < 10) {
+            #this one has bad spacing
+            ...
+        } # and don't put one here
+    }
 ```
 
 * Code which is unfinished or a "hack" which should be fixed is marked as
@@ -298,19 +298,19 @@ so it won't be applied. The second is the correct form. Very embarrassing.
 variables are undef, this may cause problems. Also avoid string concatenation
 (which defeats string checking).
 ```perl
-	   _trace('Name = ', $name) if $_TRACE;
+           _trace('Name = ', $name) if $_TRACE;
 ```
 Incorrect usage:
 ```perl
-	   _trace("Name = $name") if $_TRACE; # WRONG
-	   _trace('Name ='.$name) if $_TRACE; # WRONG
+           _trace("Name = $name") if $_TRACE; # WRONG
+           _trace('Name ='.$name) if $_TRACE; # WRONG
 ```
 _trace statements never need a '\n' at the end.
 
 * Perl commands that are methods should be followed by a parenthesis (no
 space) like all methods.
 ```perl
-	   if (defined($foo)) {...
+           if (defined($foo)) {...
       not  if (defined $foo)  {...
 ```
 
@@ -350,8 +350,8 @@ Prepend a '_' to private methods and variables.
 ```perl
      my($_GLOBAL_PRIVATE) = ...;
      sub _foo {
-     my($self) = @_;
-     ...
+         my($self) = @_;
+         ...
      }
      _foo($self);
 ```
@@ -379,7 +379,7 @@ avoids having to know the field names of all super/sub classes when
 adding a new field to a class.
 
      ex.
-```perl	 
+```perl  
      my($fields) = {};
      $self->{$_PACKAGE} = $fields;
      $fields->{'foo'} = ...;
@@ -388,9 +388,9 @@ When calling overridden method in superclass, try to use the following
 form:
 ```perl
      sub some_method {
-     my($self) = shift;
-     .... my stuff here...
-     return $self->SUPER::my_method(@_);
+         my($self) = shift;
+         .... my stuff here...
+         return $self->SUPER::my_method(@_);
      }
 ```
 This allows the superclass to change its parameters and return types without
@@ -425,16 +425,16 @@ the word 'temp' in a variable name. Avoiding temporary variables makes
 it easier to analyze long methods. This rule can be relaxed in certain
 cases (like format statements).
      ex.
-```perl	 
+```perl  
      sub add_error {
-	 my($self, $error) = @_;
+         my($self, $error) = @_;
 
-	 ### like this
-	 push(@{$self->[$_IDI]->{'errors'}}, $error);
+         ### like this
+         push(@{$self->[$_IDI]->{'errors'}}, $error);
 
-	 ### not this
-	 #my($temp_ref) = $self->[$_IDI]->{'errors'};
-	 # push(@$temp_ref, $error);
+         ### not this
+         #my($temp_ref) = $self->[$_IDI]->{'errors'};
+         # push(@$temp_ref, $error);
      }
 ```
 
@@ -507,8 +507,8 @@ with some arguments, so the above form is rarely used.
 * Try to always unwrap arguments as the first statement.
 ```perl
      sub foo {
-	 my($self, $count, $file_name) = @_;
-	 ...
+         my($self, $count, $file_name) = @_;
+         ...
      }
 ```
 
@@ -544,13 +544,13 @@ coupling that was in Model.AuthUserRealmList.  It's caused by the
 implicit coupling natural to the use of inheritance:
 ```perl
     sub internal_post_load_row {
-	my($self, $row) = @_;
-	return 0
-	    unless shift->SUPER::internal_post_load_row(@_);
-	my($fields) = $self->[$_IDI];
-	return $fields->{is_defined_for_facade}
-	    && $_R->new($self->new_other('RealmOwner')->load_from_properties($row))
-	    ->can_user_execute_task($fields->{task}, $self->req);
+        my($self, $row) = @_;
+        return 0
+            unless shift->SUPER::internal_post_load_row(@_);
+        my($fields) = $self->[$_IDI];
+        return $fields->{is_defined_for_facade}
+            && $_R->new($self->new_other('RealmOwner')->load_from_properties($row))
+            ->can_user_execute_task($fields->{task}, $self->req);
     }
 ```
 What's happening here is that it assumes $fields is defined.  That's not
@@ -558,17 +558,17 @@ necessarily the case.  Perl autovivifies the $fields hash, which means
 that is_defined_for_facade is false even if you don't enter this routine:
 ```perl
     sub load_all_for_task {
-	my($self, $task_id) = @_;
-	$task_id = $_TI->from_any($task_id || $self->req('task_id'));
-	$self->[$_IDI] = _init($self, $task_id);
-	return $self->req->with_realm(
-	    $self->req('auth_user'),
-	    sub {
-		return $self->load_all({
-		    task_id => $task_id,
-		});
-	    },
-	);
+        my($self, $task_id) = @_;
+        $task_id = $_TI->from_any($task_id || $self->req('task_id'));
+        $self->[$_IDI] = _init($self, $task_id);
+        return $self->req->with_realm(
+            $self->req('auth_user'),
+            sub {
+                return $self->load_all({
+                    task_id => $task_id,
+                });
+            },
+        );
     }
 ```
 There are many other entry points that will call internal_post_load_row to be
