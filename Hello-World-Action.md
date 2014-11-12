@@ -3,9 +3,9 @@ Below are the steps to create simple task which returns "Hello World!" as a text
 * Modify Facade/NewProject.pm, add the lines prefixed with `>`. The Facade file contains all the application URIs and maps each Task to a URI.
 ```
 __PACKAGE__->new({
-    uri => 'npx',
-    http_host => 'www.npx.com',
-    mail_host => 'npx.com',
+    uri => 'newproject',
+    http_host => 'www.newproject.com',
+    mail_host => 'newproject.com',
     is_production => 1,
     Text => [
         [site_name => q{Some Corp, Inc.}],
