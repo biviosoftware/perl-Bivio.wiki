@@ -1,11 +1,5 @@
 ## UI.View
 
-* [[UI.Widget]]
-
-* [[UI.WidgetValueSource]]
-
-* [[UI.WidgetValue]]
-
 ### Why not use Template Toolkit?
 
 We think TT2's style of templating is inside out.  (Same goes for *many* templating languages: Cold Fusion, ASP, JSP, Velocity, PHP, ...)
