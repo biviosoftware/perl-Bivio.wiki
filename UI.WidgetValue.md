@@ -11,13 +11,13 @@ e.g. [qw(auth_user display_name)] and [qw(Model.GroupUserList role)].
 * Values are interpreted in a context, called a WidgetValueSource.  As each name
 is interpreted, the source changes so for [qw(auth_realm owner display_name)]
 
-$req is initial source, and the values are interpreted in order:
+    $req is initial source, and the values are interpreted in order:
+    The AgentHTTP.Request attribute "auth_realm" is the current realm, 
+    the "owner" is a reference to the Model.RealmOwner for the realm,
+    the "display_name" is a property on the Model.RealmOwner
 
 ```perl
-# The AgentHTTP.Request attribute "auth_realm" is the current realm, 
-# the "owner" is a reference to the Model.RealmOwner for the realm,
-# the "display_name" is a property on the Model.RealmOwner
-$req->get('auth_realm')->get('owner')->get('display_name');
+    $req->get('auth_realm')->get('owner')->get('display_name');
 ```
 
 * Simple widgets take their $source in render() and simple use that unmodified
