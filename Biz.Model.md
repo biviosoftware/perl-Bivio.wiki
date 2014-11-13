@@ -61,5 +61,6 @@ instead of returning the loaded object, it returns true or false
 intentionally longer name  
 if you type unauth, you should be thinking carefully about security
 
+Example model hierarchy.
 [![Model hierarchy](images/model.png)](images/model.png)
 _(Click for larger view)_
