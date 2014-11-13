@@ -31,20 +31,33 @@
 ### Enums  
 As an exception to the general rule that types are function libraries, each value in an enum is an object instance.
 
-### Methods compiled for Enums when they're loaded:  
-supposing we have an Enum with FOO and BAR as value names:
+Enums can be a task item. Calling `execute()` on an enum puts the value on the request with the "Type.&lt;Enum Class>" key.
 
-`eq_foo()`
+Enum values automatically generate certain convenience methods. For example, the Gender Enum defined below:
 
-`eq_bar()`
+```perl
+__PACKAGE__->compile([
+    UNKNOWN => [0],
+    FEMALE => [1],
+    MALE => [2],
+]);
+```
+will have additional methods defined based on the enum values:
 
-For example, MyEnum->BAR->equals(MyEnum->BAR) is equivalent to MyEnum->BAR->eq_bar.
+```perl
+    my($value) = ...;
+    // shortcut for Bivio::Type::Gender->equals(Bivio::Type::Gender->FEMALE)
+    if ($value->eq_female) {
+        ....
+    }
+```
 
-`execute_foo()`
+```perl
+    // shortcut for Bivio::Type::Gender->MALE->execute($req);
+   Bivio::Type::Gender->execute_male($req)
+```
 
-`execute_bar()'
-
-For example, MyEnum->BAR->execute($req) is equivalent to MyEnum->execute_bar($req).
+Enums can delegate some or all of their values to the application by deriving from Type.EnumDelegator. For example the Bivio::Auth::Role (or Auth.Role) module defines its Enum values in Bivio::Delegate::Role which most applications will override to provide application specific role.
 
 ### Basic Types
 
@@ -57,6 +70,7 @@ For example, MyEnum->BAR->execute($req) is equivalent to MyEnum->execute_bar($re
 
 ### Some Interesting enums
 
+* [Type.UserAgent](http://www.bivio.biz/src/Type.UserAgent)
 * [Agent.TaskId](http://www.bivio.biz/src/Agent.TaskId)
 * [Auth.Permission](http://www.bivio.biz/src/Auth.Permission)
 * [Auth.Role](http://www.bivio.biz/src/Auth.Role)
