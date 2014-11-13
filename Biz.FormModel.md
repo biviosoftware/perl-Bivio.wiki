@@ -1,6 +1,6 @@
 ## FormModel
 
-incoming data validation and changes to the database
+Provides incoming data validation and changes to the database
 
 ### Typical lifecycle of a form on the web
 
