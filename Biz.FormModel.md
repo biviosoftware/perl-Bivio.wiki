@@ -25,8 +25,6 @@ say, the incoming data had a malformed date, or email address
 
 `execute_ok()`
 
-`execute_unwind()`
-
 `validate()`
 
 `internal_pre_execute()`
