@@ -71,10 +71,11 @@ Enums can delegate some or all of their values to the application by deriving fr
 ### Some Interesting enums
 
 * [Type.UserAgent](http://www.bivio.biz/src/Type.UserAgent)
-* [Agent.TaskId](http://www.bivio.biz/src/Agent.TaskId)
-* [Auth.Permission](http://www.bivio.biz/src/Auth.Permission)
-* [Auth.Role](http://www.bivio.biz/src/Auth.Role)
-* [Auth.RealmType](http://www.bivio.biz/src/Auth.RealmType)
+* [UserAgent.bunit](https://github.com/biviosoftware/perl-Bivio/blob/master/Type/t/UserAgent.bunit)
+* [Type.UserState](http://www.bivio.biz/src/Type.UserState)
+* [Type.RowTagKey](http://www.bivio.biz/src/Type.RowTagKey)
+* [Delegate.RowTagKey](http://www.bivio.biz/src/Delegate.RowTagKey)
 
+Type classes derive from a common Type base class and may form a hierarchy, below is a sample.
 [![Type hierarchy](images/type.png)](images/type.png)
 _(Click for larger view)_
