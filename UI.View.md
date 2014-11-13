@@ -46,8 +46,6 @@ It's the Widget's responsibility to manage HTML and URI encoding, CVS quoting, e
 
 ### Examples
 
-* [View.EasyForm](http://www.bivio.biz/src/View.EasyForm)
-* [View.OTP](http://www.bivio.biz/src/View.OTP)
 * [View.Search](http://www.bivio.biz/src/View.Search)
-* [View.ThreePartPage](http://www.bivio.biz/src/View.ThreePartPage)
+* [View.ThreePartPage](http://www.bivio.biz/src/View.ThreePartPage) -- a common base class
 * [View.SiteAdmin](http://www.bivio.biz/src/View.SiteAdmin)
