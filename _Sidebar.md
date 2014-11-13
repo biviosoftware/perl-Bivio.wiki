@@ -29,12 +29,12 @@
   * [[Agent.Task]]
   * [[Agent.Request]]
   * [[ShellUtil]]
-* Testing
-  * [[Test.Language]]
-  * [[Test.Unit]]
 * Application Support
   * [[Die and Exception Handling]]
   * [[IO.Config]]
+* Testing
+  * [[Test.Language]]
+  * [[Test.Unit]]
 * Concepts
   * [[Automation and Emergence]]
   * [[Statelessness and Coupling]]
