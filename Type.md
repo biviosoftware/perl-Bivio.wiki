@@ -14,7 +14,7 @@
 
 `from_literal()` -- validate and parse a value from user input, often overridden by subclass
 
-`to_literal()` -- format a value for presentation to the user
+`to_literal()` -- simple formatting a value for presentation to the user
 
 `from_sql_value()` -- parse a value from the database, rarely overridden
 
