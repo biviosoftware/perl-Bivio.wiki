@@ -38,11 +38,9 @@
 `execute_load_this()`  
 `execute_unauth_load_this()`
 
-`iteration()` (and variations)  
-`iterate_start()`  
-`unauth_iterate_start()`  
-`iterate_next_and_load()`  
-`iterate_next_and_load_new()`
+iteration (and variations)  
+`do_iterate()`
+`map_iterate()`
 
 ### Examples
 
