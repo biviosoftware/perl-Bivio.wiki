@@ -21,7 +21,7 @@
   * [[UI.Facade]]
   * [[UI.View]]
   * [[UI.Widget]]
-  * [[UI.WIdgetValue]]
+  * [[UI.WidgetValue]]
   * [[UI.ViewShortcuts]]
 * Task
   * [[Agent.Dispatcher]]
