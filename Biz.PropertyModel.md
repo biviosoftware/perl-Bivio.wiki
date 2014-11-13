@@ -4,7 +4,7 @@
 
 * Each column designates a Type and Constraint
 
-* CRUD built off the meta-data, but often overridden for defaults
+* CRUD (create, read, update, delete) built off the meta-data, but often overridden for defaults
 
 * Most models are owned by a realm, and therefore have a realm_id field
 
