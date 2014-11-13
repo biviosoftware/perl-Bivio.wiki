@@ -52,4 +52,6 @@
 
 ### Implementation
 
+Application facade classes derive from UI.FacadeBase which provides text and URL task routes for BOP's base features.
+
 * [UI.FacadeBase](http://www.bivio.biz/src/UI.FacadeBase) _(src)_
