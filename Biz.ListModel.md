@@ -1,6 +1,6 @@
 ## ListModel
 
-* Object-oriented SELECT interface
+* Object-oriented SELECT interface. The query interface to the database.
 
 * Paging
 
