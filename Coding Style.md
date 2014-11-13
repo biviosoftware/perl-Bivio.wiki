@@ -497,11 +497,6 @@ with some arguments, so the above form is rarely used.
    Bivio::IO::Alert->warn
 ```
 
-* If you can continue, but would like to log the error use
-```perl
-   Bivio::IO::Alert->warn
-```
-
 ### Arguments
 
 * Try to always unwrap arguments as the first statement.
