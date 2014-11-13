@@ -128,9 +128,9 @@ Use C-c c in emacs to create constants.
 
 * Protected methods begin with an `internal_` prefix, as in:
 
-        `internal_this_class_family()`
+        internal_this_class_family()
 
-     Called to do something from subclasses to superclasses or vice-versa.
+Called to do something from subclasses to superclasses or vice-versa.
 
 ```perl
      sub internal_this_class_family {
