@@ -66,17 +66,17 @@ Models contain the ORM (object relational mapping) and application business logi
 
 * [[ShellUtil]]: command line View and Controller
 
-### Testing
-
-* [[Test.Language]]: HTTP and email acceptance testing
-
-* [[Test.Unit]]: Declarative execution of object methods
-
 ### Application Support
 
 * [[Die and Exception Handling]]
 
 * [[IO.Config]]
+
+### Testing
+
+* [[Test.Language]]: HTTP and email acceptance testing
+
+* [[Test.Unit]]: Declarative execution of object methods
 
 ### Concepts
 
