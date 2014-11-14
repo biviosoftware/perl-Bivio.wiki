@@ -5,7 +5,5 @@ Usually Actions provide only class-level methods and do their work through an `e
 ### Example actions
 
 * [Action.UserLogout](http://www.bivio.biz/src/Action.UserLogout)
-* [Action.ClientRedirect](http://www.bivio.biz/src/Action.RealmFile)
-* [Action.MySite](http://www.bivio.biz/src/Action.MySite)
-* [Action.RealmMail](http://www.bivio.biz/src/Action.RealmMail)
-* [Action.TestBackdoor](http://www.bivio.biz/src/Action.TestBackdoor)
+* [Action.AssertNotRobot](http://www.bivio.biz/src/Action.AssertNotRobot)
+* [Action.RealmFile](http://www.bivio.biz/src/Action.RealmFile)
