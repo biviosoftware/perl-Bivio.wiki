@@ -72,6 +72,8 @@ Models contain the ORM (object relational mapping) and application business logi
 
 * [[IO.Config]]
 
+* [[IO.Trace]]
+
 ### Testing
 
 * [[Test.Language]]: HTTP and email acceptance testing
