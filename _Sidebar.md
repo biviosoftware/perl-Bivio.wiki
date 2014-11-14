@@ -35,7 +35,5 @@
 * Testing
   * [[Test.Language]]
   * [[Test.Unit]]
-* Concepts
-  * [[Statelessness and Coupling]]
-  * [[Name with Discipline]]
+* Miscellaneous
   * [[Coding Style]]
