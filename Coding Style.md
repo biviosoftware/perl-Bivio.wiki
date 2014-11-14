@@ -254,19 +254,6 @@ this table.
      $_IDI is the instance data index, see Bivio::UNIVERSALx
 ```
 
-* CONNECT BY should be programmed as follows:
-```sql
-     SELECT expense_category_id, name, deductible,
-     parent_category_id, level
-     FROM expense_category_t
-     START WITH realm_id=? AND parent_category_id IS NULL
-     CONNECT BY realm_id=?
-     AND parent_category_id = PRIOR expense_category_id
-     ORDER BY LEVEL;
-```
-The realm_id and any other constant qualifying parameters (e.g. volume)
-should be specified in the "START WITH" and the "CONNECT BY".
-
 ### Syntax
 
 #### Perl/General:
@@ -283,7 +270,7 @@ should be specified in the "START WITH" and the "CONNECT BY".
 It is harmless if the debugger isn't running. compile.PL has this otherwise
 you never get a chance to "break" the debugger.
 
-* Watch out for this one:
+* 0 and '0' are false, '0.00' is not false:
 ```perl
      my($value) = '0.00';
      #--- case one ------
@@ -292,7 +279,7 @@ you never get a chance to "break" the debugger.
      $value = 'blah' if $value == 0;
 ```
 The two cases aren't equivalent, the first case isn't using numeric comparison
-so it won't be applied. The second is the correct form. Very embarrassing.
+so it won't be applied. The second is the correct form.
 
 * Avoid variable interpolation in trace and die statements. If the
 variables are undef, this may cause problems. Also avoid string concatenation
@@ -303,7 +290,7 @@ variables are undef, this may cause problems. Also avoid string concatenation
 Incorrect usage:
 ```perl
            _trace("Name = $name") if $_TRACE; # WRONG
-           _trace('Name ='.$name) if $_TRACE; # WRONG
+           _trace('Name =' . $name) if $_TRACE; # WRONG
 ```
 _trace statements never need a '\n' at the end.
 
@@ -416,8 +403,8 @@ the servers,
 after each request. Put it on the request if you need global state (context)
 during a operation.
 
-* Avoid putting logic in perl programs. It is likely it will be reused, so
-create a module that contains the logic and call it from the program. For
+* Avoid putting logic in perl scripts. It is likely it will be reused, so
+create a module that contains the logic and call it from the script. For
 an example, see the perl/Bivio/Biz/Util directory.
 
 * Don't use temporary variables in a method if it can be avoided. Never use
