@@ -38,7 +38,7 @@
 `execute_unauth_load_this()`
 
 iteration (and variations)  
-`do_iterate()`
+`do_iterate()`  
 `map_iterate()`
 
 ### Examples
