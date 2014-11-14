@@ -59,9 +59,9 @@ and passed to the code_ref as arguments (the first argument is always $source).
 
 `[['Model.MotionForm', '->get_motion_document'], 'path']`
 
-would be equivalent to $req->get('Model.MotionForm')->get_motion_document->get('path')
+would be equivalent to `$req->get('Model.MotionForm')->get_motion_document->get('path')`
 
 `['Model.MotionForm', '->get_motion_document', 'path']`
 
-would be equivalent to $req->get('Model.MotionForm')->get_motion_document('path')
+would be equivalent to `$req->get('Model.MotionForm')->get_motion_document('path')`
 
