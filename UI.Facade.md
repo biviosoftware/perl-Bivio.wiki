@@ -1,24 +1,8 @@
-## UI.Facade
-
 * Collect all strings used in the UI into a single file
 
 * Useful for co-branding or internationalization
 
 * Map URIs to and from Tasks
-
-* Task
-
-  * [UI.Task](http://www.bivio.biz/src/FacadeComponent.Task) _(src)_
-
-  * `parse_uri()` handles incoming URIs
-
-  * `format_uri()` handles outgoing URIs
-
-  * /foo/bar
-
-  * ?/baz
-
-  * see also [[Name with Discipline]]
 
 * Text: strings for user interface
 
@@ -28,13 +12,7 @@
 
   * ThreePartPage_want_dock_left_standard
 
-* Color
-
-* Font
-
 * FormError: customize error messages
-
-* HTML
 
 ### Facade Value Lookup
 
@@ -49,6 +27,31 @@
 * Keys in UI.FacadeBase are fairly general
 
 * Application facades override defaults with more specific keys
+
+### UI.Task (not Agent.Task)
+
+The general pattern in BOP: &lt;domain>/&lt;realm>/&lt;task>/&lt;path_info>?&lt;query>
+
+  * domain: directs parser to a [[UI.Facade]] with task map
+
+  * realm: is a subset of data, users, permissions (data context)
+
+  * task: a unit of work looked up by uri (or part of email address, or ...)
+
+  * path_info: data for task, if task accepts/wants it
+
+  * query: parameters to ListModel, usually
+    ([SQL.ListQuery](http://www.bivio.biz/src/SQL.ListQuery)) _(src)_
+
+  * [UI.Task](http://www.bivio.biz/src/FacadeComponent.Task) _(src)_
+
+  * `parse_uri()` handles incoming URIs
+
+  * `format_uri()` handles outgoing URIs
+
+  * /pub/login -- global URI, no realm
+
+  * ?/mail -- URI with realm place-holder
 
 ### Implementation
 
