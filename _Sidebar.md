@@ -36,7 +36,6 @@
   * [[Test.Language]]
   * [[Test.Unit]]
 * Concepts
-  * [[Automation and Emergence]]
   * [[Statelessness and Coupling]]
   * [[Name with Discipline]]
   * [[Coding Style]]
