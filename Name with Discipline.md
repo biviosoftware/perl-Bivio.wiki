@@ -120,6 +120,6 @@ and mistake integer (version)
 
 * [[UI.Facade]] keys
 
-* method names (see examples in [[Biz.Model] and [[Biz.ListModel]]
+* method names (see examples in [[Biz.Model]] and [[Biz.ListModel]]
 
 * BConf files use their package name for the hash key
