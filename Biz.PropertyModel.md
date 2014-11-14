@@ -13,7 +13,6 @@
 `create()` (and variations, including update)  
 `create_or_update()`  
 `unauth_create_or_update()`  
-`unauth_create_or_update_keys()`  
 `update()`
 
 `delete()` (and variations)  
