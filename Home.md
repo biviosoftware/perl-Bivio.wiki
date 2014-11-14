@@ -80,8 +80,6 @@ Models contain the ORM (object relational mapping) and application business logi
 
 ### Concepts
 
-* [[Automation and Emergence]]
-
 * [[Statelessness and Coupling]]
 
 * [[Name with Discipline]]
