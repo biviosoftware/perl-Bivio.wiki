@@ -32,11 +32,11 @@ Models contain the ORM (object relational mapping) and application business logi
 
 * [[Biz.Model]]: business logic and persistence
 
-  * [[Biz.PropertyModel]]: CRUD (create/read/update/delete) to a database table 
+  * [[Biz.FormModel]]: user input validation and application business logic
 
   * [[Biz.ListModel]]: tabular data-set with paging and sorting
 
-  * [[Biz.FormModel]]: user input validation and application business logic
+  * [[Biz.PropertyModel]]: CRUD (create/read/update/delete) to a database table 
 
 * [[Biz.Action]]: transient business logic 
 
