@@ -78,10 +78,6 @@ Models contain the ORM (object relational mapping) and application business logi
 
 * [[Test.Unit]]: Declarative execution of object methods
 
-### Concepts
-
-* [[Statelessness and Coupling]]
-
-* [[Name with Discipline]]
+### Miscellaneous
 
 * [[Coding Style]]
