@@ -6,10 +6,10 @@
 context of the previous name.
 
 * The values are not blessed so they are simple to specify, 
-e.g. [qw(auth_user display_name)] and [qw(Model.GroupUserList role)].
+e.g. [qw(auth_user display_name)] and ['Model.GroupUserList',  'role'].
 
 * Values are interpreted in a context, called a WidgetValueSource.  As each name
-is interpreted, the source changes so for [qw(auth_realm owner display_name)]
+is interpreted, the source changes so for ['auth_realm', 'owner', 'display_name']
 
     $req is initial source, and the values are interpreted in order:
     The AgentHTTP.Request attribute "auth_realm" is the current realm, 
@@ -17,6 +17,7 @@ is interpreted, the source changes so for [qw(auth_realm owner display_name)]
     the "display_name" is a property on the Model.RealmOwner
 
 ```perl
+    # ['auth_realm', 'owner', 'display_name']
     $req->get('auth_realm')->get('owner')->get('display_name');
 ```
 
@@ -33,7 +34,7 @@ of their attributes in the context of that WidgetValueSource (typically a ListMo
 of the widget value elements as the arguments to the method.  The
 object ($self) is the current source.
 
-* They nest, so you can say: [[qw(->req Type.UserAgent)], '->is_browser']
+* They nest, so you can say: [['->req', 'Type.UserAgent'], '->is_browser']
 
   1. The nested elements are evaluated in the context of the first source
 so ->req is called on that source.
@@ -49,8 +50,6 @@ the result is inverted (not).
 
 * If the first element is a sub {}, the rest of the arguments are evaluated
 and passed to the code_ref as arguments (the first argument is always $source).
-
-* If $source is a hash_ref, the next element must be a key in the hash_ref.
 
 * As always, widget values are interpreted in a fast fail context.
 
