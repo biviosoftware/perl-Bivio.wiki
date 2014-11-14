@@ -1,6 +1,6 @@
 ## Models: Object-Relational Mapping (ORM) and Business Logic
 
-* Models are the data "holder" objects in bop.  Data is accessed
+* Models are the data "holder" objects in BOP.  Data is accessed
 via Collection.Attributes, but the data may be loaded from
 SQL (ORM), via an arbitrary data source (unusual),
 by an HTTP POST, or direct execution (calling a FormModel).
@@ -34,7 +34,7 @@ instance which provides the ListFormModel's primary keys.
 ### Interfaces of interest
 `internal_initialize()`  
 describes the attributes of the model (like columns of a table)  
-declaratively uses bop's extensive collection of types
+declaratively uses BOP's extensive collection of types
 
 `execute.*()`  
 gets called statically and passed an [[Agent.Request]]  

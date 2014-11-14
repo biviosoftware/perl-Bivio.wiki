@@ -1,4 +1,4 @@
-## Quick Start Guide to bop
+## Quick Start Guide to BOP
 
 Concepts:
 
@@ -16,7 +16,7 @@ Review
 
 * Goal: familiarity with code base
 
-* Breadth-first survey of bop
+* Breadth-first survey of BOP
 
 * Rich hierarchy of 850 classes evolved over 10 years
 
