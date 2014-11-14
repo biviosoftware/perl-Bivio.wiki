@@ -32,6 +32,7 @@
 * Application Support
   * [[Die and Exception Handling]]
   * [[IO.Config]]
+  * [[IO.Trace]]
 * Testing
   * [[Test.Language]]
   * [[Test.Unit]]
