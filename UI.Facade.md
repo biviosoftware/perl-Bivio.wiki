@@ -55,6 +55,6 @@ The general pattern in BOP: &lt;domain>/&lt;realm>/&lt;task>/&lt;path_info>?&lt;
 
 Application facade classes derive from UI.FacadeBase which provides text and URL task routes for BOP's base features.
 
-* [UI.FacadeBase](http://www.bivio.biz/src/UI.FacadeBase) _(src)_
+* [UI.FacadeBase](http://www.bivio.biz/src/UI.FacadeBase)
 
-* [UI.Task](http://www.bivio.biz/src/FacadeComponent.Task) _(src)_
+* [UI.Task](http://www.bivio.biz/src/FacadeComponent.Task)
