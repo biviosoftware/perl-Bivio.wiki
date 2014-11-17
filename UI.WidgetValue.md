@@ -65,3 +65,6 @@ would be equivalent to `$req->get('Model.MotionForm')->get_motion_document->get(
 
 would be equivalent to `$req->get('Model.MotionForm')->get_motion_document('path')`
 
+### Implementation
+
+* [UI.WidgetValueSource](http://www.bivio.biz/src/UI.WidgetValueSource)
