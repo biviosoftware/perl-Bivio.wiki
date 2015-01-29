@@ -2,7 +2,7 @@
 
 ### Module API
 
-* IO.Config provides (key, value) tuples to modules on demand.
+* [IO.Config](https://github.com/biviosoftware/perl-Bivio/blob/master/IO/Config.pm) provides (key, value) tuples to modules on demand.
 
 * Modules call Config->register with a definition of keys and defaults.  When values
 are supplied via a BConf.pm, <name>.pm, command line, or Config->introduce_values,
